@@ -1,0 +1,2152 @@
+[
+  {
+    "question": "Nội dung GDQP học phần I là những vấn đề cơ bản về:",
+    "options": [
+      "Đường lối quốc phòng và an ninh của Đảng Cộng sản Việt Nam",
+      "Đường lối cách mạng của Đảng Cộng sản Việt Nam",
+      "Đường lối quốc phòng, an ninh của Đảng Cộng sản Việt Nam",
+      "Đường lối chiến lược quân sự của Đảng Cộng sản Việt Nam"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong những điều kiện để sinh viên được dự thi kết thúc học phần là:",
+    "options": [
+      "Có đủ 75% thời gian học tập trên lớp",
+      "Có đủ 90% thời gian học tập trên lớp",
+      "Có đủ 70% thời gian học tập trên lớp",
+      "Có đủ 80% thời gian học tập trên lớp"
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Nội dung giáo dục QP-AN học phần II là những vấn đề cơ bản về:",
+    "options": [
+      "Công tác xây dựng khu vực phòng thủ",
+      "Công tác quốc phòng, an ninh",
+      "Công tác xây dựng nền quốc phòng, an ninh",
+      "Công tác xây dựng thế trận chiến tranh nhân dân"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Nội dung giáo dục QP-AN học phần III là những vấn đề cơ bản về:",
+    "options": [
+      "Các môn kỹ thuật, chiến thuật quốc phòng, an ninh",
+      "Chiến thuật, kỹ thuật chiến đấu và đội ngũ đơn vị",
+      "Quân sự chung",
+      "Các môn chung về quân sự, an ninh và bắn súng tiểu liên AK"
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Chứng chỉ QP-AN là một trong những điều kiện để:",
+    "options": [
+      "Tính điểm trung bình các môn học",
+      "Xét tốt nghiệp cao đẳng, đại học",
+      "Xét học bổng",
+      "Xếp loại học lực của sinh viên"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Một trong những điều kiện để sinh viên được dự thi kết thúc học phần là:",
+    "options": [
+      "Có điểm các lần kiểm tra",
+      "Có đủ 70% thời gian học tập trên lớp",
+      "Có điểm các lần kiểm tra đạt từ 5 điểm trở lên",
+      "Có đủ trên 50% thời gian học tập trên lớp"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong những đối tượng được miễn học môn học QP-AN là:",
+    "options": [
+      "Học sinh, sinh viên đã hoàn thành nghĩa vụ quân sự.",
+      "Học sinh, sinh viên bị ốm đau, tai nạn đang điều trị tại bệnh viện.",
+      "Học sinh, sinh viên là tu sỹ",
+      "Học sinh, sinh viên có bằng tốt nghiệp sỹ quan quân đội, công an"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Một trong những phương pháp được sử dụng để nghiên cứu giáo dục quốc phòng, an ninh",
+    "options": [
+      "Phương pháp nghiên cứu lý thuyết",
+      "Phương pháp nghiên cứu tông hợp",
+      "Phương pháp nghiên cứu thực tế",
+      "Phương pháp nghiên cứu giả thuyết"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Một trong những đối tượng được tạm hoãn môn học giáo dục quốc phòng an ninh là:",
+    "options": [
+      "Học sinh, sinh viên là dân quân, có giấy xác nhận của địa phương",
+      "Học sinh, sinh viên bị ốm đau, tai nạn, thai sản",
+      "Học sinh, sinh viên là tự vệ, có giấy xác nhận của cơ quan",
+      "Học sinh, sinh viên đã tham gia nghĩa vụ quân sự"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Một trong những đối tượng được miễn học môn học giáo dục quốc phòng – an ninh là:",
+    "options": [
+      "Học sinh, sinh viên là dân quân tự vệ",
+      "Học sinh, sinh viên bị ốm đau, tai nạn",
+      "Học sinh, sinh viên là người nước ngoài",
+      "Học sinh, sinh viên đã tham gia nghĩa vụ quân sự"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Cơ sở phương pháp luận chung nhất của việc nghiên cứu giáo dục quốc phòng, an ninh là:",
+    "options": [
+      "Tư tưởng Hồ Chí Minh và đường lối, quan điểm của Đảng",
+      "Chủ nghĩa Mác – Lênin và tư tưởng quân sư của Hồ Chí Minh",
+      "Triết học Mác – Lênin và tưởng Hồ Chí Minh",
+      "Học thuyết Mác – Lênin và tư tưởng Hồ Chí Minh"
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Trong nghiên cứu lĩnh hội các kiến thức, kỹ năng quốc phòng, an ninh cần sử dụng kết hợp phương pháp dạy học nào?",
+    "options": [
+      "Lý luận và thực tiễn",
+      "Kỹ thuật và chiến thuật",
+      "Lý thuyết và thực hành",
+      "Học tập và rèn luyện"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Cơ sở lý luận để Đảng ta đề ra chủ trương, đường lối chiến lược xây dựng nền quốc phòng toàn dân, xây dựng lực lượng vũ trang nhân dân và tiến hành chiến tranh bảo vệ Tổ quốc là học thuyết Mác – Lênin, tư tưởng Hồ Chí Minh:",
+    "options": [
+      "Về cách mạng giải phóng dân tộc",
+      "Về chiến tranh, quân đội và bảo vệ Tổ quốc",
+      "Về giai cấp và đấu tranh giai cấp",
+      "Về đấu tranh giành chính quyền"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Các quan điểm của Đảng về xây dựng lực lượng vũ trang nhân dân, tiến hành chiến tranh nhân dân đều có tính kế thừa và phát triển về:",
+    "options": [
+      "Truyền thống quân sự độc đáo của dân tộc",
+      "Truyền thống đoàn kết toàn dân tộc",
+      "Truyền thống dựng nước của ông cha",
+      "Truyền thống yêu nước nồng nàn"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Theo thông tư 05/2020/TT-BGDĐT ngày 18 tháng 3 năm 2020 của Bộ Giáo dục và Đào tạo, chương trình Giáo dục Quốc phòng – An ninh gồm:",
+    "options": [
+      "3 học phần, thời lượng 135 tiết.",
+      "4 học phần, thời lượng 165 tiết.",
+      "4 học phần, thời lượng 135 tiết.",
+      "3 học phần, thời lượng 165 tiết."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Một trong những đối tượng được miễn học thực hành kỹ năng quân sự là:",
+    "options": [
+      "Học sinh, sinh viên là phụ nữ mang thai.",
+      "Học sinh, sinh viên bị ốm đau, tai nạn",
+      "Học sinh, sinh viên là người nước ngoài",
+      "Học sinh, sinh viên đã hoàn thành nghĩa vụ quân sự"
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Theo quan điểm của chủ nghĩa Mác-Lênin về chiến tranh:",
+    "options": [
+      "Chiến tranh Là một hiện tượng chính trị xã hội có tính lịch sử.",
+      "Chiến tranh Là những cuộc xung đột tự phát ngẫu nhiên.",
+      "Chiến tranh Là một hiện tượng xã hội mang tính vĩnh viễn.",
+      "Chiến tranh Là những xung đột do mâu thuẫn không mang tính xã hội."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Theo quan điểm của chủ nghĩa Mác-Lênin về chiến tranh:",
+    "options": [
+      "Chiến tranh bắt nguồn ngay từ khi xuất hiện loài người.",
+      "Chiến tranh bắt nguồn từ khi xuất hiện chế độ tư hữu, có giai cấp và nhà nước.",
+      "Chiến tranh bắt nguồn từ sự phát triển tất yếu khách quan của loài người.",
+      "Chiến tranh bắt nguồn từ khi xuất hiện các hình thức tôn giáo."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Theo quan điểm của chủ nghĩa Mác lênin về chiến tranh:",
+    "options": [
+      "Chiến tranh có ngay từ khi xuất hiện loài người.",
+      "Chiến tranh là quy luật khách quan của xã hội loài người.",
+      "Chiến tranh là hiện tượng lịch sử - xã hội của loài người.",
+      "Chiến tranh là hiện tượng xã hội tự nhiên ngoài ý muốn chủ quan của con người."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Theo quan điểm của chủ nghĩa Mác-Lênin về bản chất của chiến tranh:",
+    "options": [
+      "Là kế tục mục tiêu kinh tế bằng thủ đoạn bạo lực.",
+      "Là thủ đoạn để đạt được mục tiêu chính trị của một giai cấp.",
+      "Là kế tục chính trị bằng thủ đoạn bạo lực.",
+      "Là thủ đoạn chính trị của một giai cấp."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Chủ nghĩa Mác- Lênin, tư tưởng Hồ Chí Minh xác định thái độ đối với chiến tranh là:",
+    "options": [
+      "Phản đối tất cả các cuộc chiến tranh.",
+      "Ủng hộ các cuộc chiến tranh chống áp bức, nô dịch.",
+      "Phản đối các cuộc chiến tranh phản cách mạng.",
+      "Ủng hộ chiến tranh chính nghĩa, phản đối chiến tranh phi nghĩa."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Theo quan điểm của chủ nghĩa Mác-Lênin về quan hệ giữa chiến tranh với chính trị:",
+    "options": [
+      "Chính trị là con đường, là phương tiện của chiến tranh.",
+      "Chính trị là một thời đoạn, một bộ phận của chiến tranh.",
+      "Chính trị chi phối và quyết định toàn bộ tiến trình và kết cục của chiến tranh.",
+      "Chính trị không thể sử dụng kết quả sau chiến tranh để đề ra nhiệm vụ, mục tiêu mới cho giai cấp."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Hồ Chí Minh khẳng định mục đích cuộc chiến tranh của dân ta chống thực dân Pháp xâm lược là:",
+    "options": [
+      "Bảo vệ nhân dân, bảo vệ chế độ, bảo vệ tổ quốc.",
+      "Bảo vệ đất nước và chống ách đô hộ của thực dân, đế quốc.",
+      "Bảo vệ tính mạng, tài sản của nhân dân, của chế độ XHCN.",
+      "Bảo vệ độc lập dân tộc, chủ quyền quốc gia và thống nhất đất nước."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Theo tư tưởng Hồ Chí Minh nhất thiết phải sử dụng bạo lực cách mạng:",
+    "options": [
+      "Để có thể ngoại giao trên thế mạnh.",
+      "Để xây dựng chế độ mới.",
+      "Để giành chính quyền và giữ chính quyền.",
+      "Để lật đổ chế độ cũ."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Quan điểm chủ nghĩa Mac-Lênin về bản chất giai cấp của quân đội:",
+    "options": [
+      "Mang bản chất của giai cấp bóc lột.",
+      "Mang bản chất của nhân dân lao động.",
+      "Mang bản chất của giai cấp, của nhà nước đã tổ chức, nuôi dưỡng và sử dụng quân đội đó.",
+      "Mang bản chất của dân tộc sử dụng quân đội đó."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong những nguyên tắc cơ bản và quan trọng nhất về xây dựng quân đội kiểu mới của Lênin là:",
+    "options": [
+      "Sự lãnh đạo của Đảng cộng sản đối với quân đội.",
+      "Giữ vững quan điểm giai cấp trong xây dựng quân đội.",
+      "Tính kỷ luật cao là yếu tố quyết định sức mạnh quân đội",
+      "Quân đội chính quy, hiện đại, trung thành với giai cấp công nhân và nhân dân lao động."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Một trong những nguyên tắc cơ bản về xây dựng Hồng quân của Lênin là:",
+    "options": [
+      "Trung thành với mục đích, lý tưởng cộng sản.",
+      "Trung thành với chủ nghĩa quốc tế vô sản.",
+      "Trung thành với giai cấp vô sản trong nước và quốc tế.",
+      "Trung thành với nhà nước của giai cấp công nông."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Lênin xác định nguyên tắc đoàn kết quân dân trong xây dựng quân đội:",
+    "options": [
+      "Sự đoàn kết gắn bó nhất trí Hồng quân với nhân dân lao động.",
+      "Sự nhất trí quân dân và các lực lượng tiến bộ trên toàn thế giới.",
+      "Sự đoàn kết thống nhất quân đội với nhân dân.",
+      "Sự nhất trí quân dân và các lực lượng vũ trang."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Một trong những nguyên tắc cơ bản xây dựng Hồng quân của Lênin là:",
+    "options": [
+      "Xây dựng quân đội có kỷ luật, có tính chiến đấu cao.",
+      "Xây dựng quân đội chính qui.",
+      "Xây dựng quân đội hiện đại.",
+      "Xây dựng quân đội hùng mạnh cả về số lượng và chất lượng."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Chủ tịch Hồ Chí Minh khẳng định sự ra đời của quân đội ta:",
+    "options": [
+      "Là một tất yếu có tính quy luật trong đấu tranh giai cấp, đấu tranh dân tộc ở Việt Nam.",
+      "Là một hiện tượng ngẫu nhiên trong quá trình cách mạng Việt Nam.",
+      "Là một sự kế thừa trong lịch sử chống giặc ngoại xâm.",
+      "Là một hiện tượng tự phát do đòi hỏi của chiến tranh cách mạng."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Theo tư tưởng Hồ Chí Minh, Quân đội nhân dân Việt Nam:",
+    "options": [
+      "Mang bản chất nông dân.",
+      "Mang bản chất giai cấp công – nông do Đảng lãnh đạo.",
+      "Mang bản chất giai cấp công nhân.",
+      "Mang bản chất nhân dân lao động Việt Nam."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Quân đội ta mang bản chất giai cấp công nhân đồng thời có:",
+    "options": [
+      "Tính quần chúng sâu sắc.",
+      "Tính phong phú đa dạng.",
+      "Tính nhân dân, tính dân tộc sâu sắc.",
+      "Tính phổ biến, rộng rãi."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Theo tư tưởng Hồ Chí Minh, quân đội nhân dân Việt Nam có những chức năng:",
+    "options": [
+      "Chiến đấu, sẵn sàng chiến đấu.",
+      "Chiến đấu, lao động sản xuất, tuyên truyền.",
+      "Chiến đấu, công tác, lao động sản xuất.",
+      "Chiến đấu và tham gia giữ gìn hòa bình khu vực."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong hai nhiệm vụ chính của quân đội ta mà Chủ tịch Hồ Chí Minh khẳng định:",
+    "options": [
+      "Tiến hành phổ biến chính sách của Đảng, Nhà nước cho nhân dân.",
+      "Giúp nhân dân cải thiện đời sống.",
+      "Thiết thực tham gia lao động sản xuất góp phần xây dựng chủ nghĩa xã hội.",
+      "Làm nòng cốt phát triển kinh tế tại nơi đóng quân."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong bốn nội dung về lý luận bảo vệ Tổ quốc XHCN của Lênin là:",
+    "options": [
+      "Bảo vệ Tổ quốc XHCN là nhiệm vụ thường xuyên.",
+      "Bảo vệ Tổ quốc XHCN là một tất yếu khách quan.",
+      "Bảo vệ Tổ quốc XHCN là cấp thiết trước mắt.",
+      "Bảo vệ Tổ quốc XHCN là nhiệm vụ thường xuyên của toàn dân."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Theo quan điểm CN Mác Lênin để bảo vệ tổ quốc Xã hội chủ nghĩa phải:",
+    "options": [
+      "Tăng cường quân thường trực gắn với phát triển kinh tế xã hội.",
+      "Tăng cường thế trận gắn với thực hiện chính sách đãi ngộ.",
+      "Tăng cường tiềm lực quốc phòng gắn với phát triển kinh tế xã hội.",
+      "Tăng cường tiềm lực an ninh gắn với hợp tác quốc tế."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Theo quan niệm của chủ nghĩa Mác - Lênin, chiến tranh là:",
+    "options": [
+      "Một hiện tượng chính trị - xã hội có tính lịch sử.",
+      "Những cuộc xung đột tự phát ngẫu nhiên.",
+      "Một hiện tượng xã hội mang tính vĩnh viễn.",
+      "Những xung đột do mâu thuẫn không mang tính xã hội."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin thì chiến tranh xu hiện khi:",
+    "options": [
+      "Chiến tranh đã có ngay từ khi xuất hiện loài người.",
+      "Chiến tranh có từ khi xuất hiện chế độ tư hữu, có giai cấp và nhà nước",
+      "Chiến tranh xuất hiện từ khi con người biết tranh giành lợi ích kinh tế.",
+      "Chiến tranh diễn ra từ khi xuất hiện các hình thức tôn giáo."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin thì bản chất chiến tranh:",
+    "options": [
+      "Là kế tục mục tiêu kinh tế bằng thủ đoạn bạo lực.",
+      "Là thủ đoạn để đạt được mục tiêu chính trị của một giai cấp.",
+      "Là kế tục chính trị bằng thủ đoạn bạo lực.",
+      "Là thủ đoạn chính trị của một giai cấp."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin thì quan hệ giai đoạn chiến tranh với chính trị là:",
+    "options": [
+      "Chính trị là con đường, là phương tiện của chiến tranh.",
+      "Chính trị là một thời đoạn, một bộ phận của chiến tranh.",
+      "Chính trị chi phối và quyết định toàn bộ tiến trình và kết cục chiến tranh.",
+      "Chính trị không thể sử dụng kết quả sau chiến tranh để đề ra nhiệm vụ, mục tiêu mới cho giai cấp."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin thì bản chất giai cấp của quân đội là:",
+    "options": [
+      "Quân đội mang bản chất của giai cấp bị áp bức bóc lột.",
+      "Quân đội mang bản chất của những người lao động nghèo khổ.",
+      "Quân đội mang bản chất của giai cấp, của nhà nước đã tổ chức, nuôi dưỡng và sử dụng quân đội đó.",
+      "Quân đội mang bản chất của giai cấp nông dân và nhân dân lao động."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Hồ Chí Minh khẳng định: “Phải dùng ......, cách mạng chống lại bạo lực phản cách mạng, giành lấy chính quyền và bảo vệ chính quyền”.",
+    "options": [
+      "Sức mạnh",
+      "Lực lượng.",
+      "Bạo lực.",
+      "Quân đội."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Chủ tịch Hồ Chí Minh khẳng định sự ra đời của quân đội ta:",
+    "options": [
+      "Là một tất yếu có tính quy luật trong đấu tranh giai cấp, đấu tranh dân tộc ở Việt Nam.",
+      "Là một hiện tượng ngẫu nhiên trong quá trình cách mạng Việt Nam.",
+      "Là một sự kế thừa trong lịch sử chống giặc ngoại xâm.",
+      "Là một hiện tượng tự phát do đòi hỏi của chiến tranh cách mạng."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Quân đội nhân dân Việt Nam:",
+    "options": [
+      "Mang bản chất nông dân.",
+      "Mang bản chất giai cấp công - nông do Đảng lãnh đạo.",
+      "Mang bản chất giai cấp công nhân.",
+      "Mang bản chất nhân dân lao động Việt Nam"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Quân đội ta mang bản chất giai cấp công nhân đồng thời có:",
+    "options": [
+      "Tính quần chúng sâu sắc",
+      "Tính phong phú đa dạng.",
+      "Tính nhân dân, tính dân tộc sâu sắc.",
+      "Tính phổ biến, rộng rãi."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Theo tư tưởng Hồ Chí Minh, Quân đội nhân dân Việt Nam có những chức năng nào:",
+    "options": [
+      "Chiến đấu, sẵn sàng chiến đấu.",
+      "Chiến đấu, lao động sản xuất, phòng chống thiên tai",
+      "Chiến đấu, công tác, lao động sản xuất.",
+      "Chiến đấu và tham gia giữ gìn hòa bình khu vực."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong bốn nội dung về lý luận bảo vệ Tổ quốc xã hội chủ nghĩa của Lênin là:",
+    "options": [
+      "Bảo vệ Tổ quốc xã hội chủ nghĩa là nhiệm vụ thường xuyên.",
+      "Bảo vệ Tổ quốc xã hội chủ nghĩa là một tất yếu khách quan.",
+      "Bảo vệ Tổ quốc xã hội chủ nghĩa là cấp thiết trước mắt.",
+      "Bảo vệ Tổ quốc xã hội chủ nghĩa là nhiệm vụ thường xuyên của toàn dân."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Theo điểm chủ nghĩa Mác - Lênin, để bảo vệ tổ quốc xã hội chủ nghĩa phải:",
+    "options": [
+      "Tăng cường quân thường trực gắn với phát triển kinh tế - xã hội.",
+      "Tăng cường thế trận gắn với thực hiện chính sách đãi ngộ.",
+      "Tăng cường tiềm lực quốc phòng gắn với phát triển kinh tế - xã hội.",
+      "Tăng cường tiềm lực an ninh gắn với hợp tác quốc tế."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong những nguyên lý cơ bản của chủ nghĩa Mác – Lênin về bảo vệ Tổ quốc xã hội chủ nghĩa là:",
+    "options": [
+      "Quần chúng nhân dân lãnh đạo mọi mặt sự nghiệp bảo vệ tổ quốc xã hội chủ nghĩa.",
+      "Đảng cộng sản lãnh đạo mọi mặt sự nghiệp bảo vệ tổ quốc xã hội chủ nghĩa.",
+      "Lực lượng vũ trang lãnh đạo mọi mặt sự nghiệp bảo vệ tổ quốc xã hội chủ nghĩa.",
+      "Nhà nước lãnh đạo sự nghiệp bảo vệ tổ quốc xã hội chủ nghĩa."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Ai lãnh đạo sự nghiệp bảo vệ tổ quốc Việt Nam xã hội chủ nghĩa?",
+    "options": [
+      "Các đoàn thể, các tổ chức chính trị xã hội.",
+      "Quần chúng nhân dân.",
+      "Đảng Cộng sản Việt Nam.",
+      "Hệ thống chính trị."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Chủ tịch Hồ Chí Minh xác định vai trò của Đảng trong sự nghiệp bảo vệ tổ quốc xã hội chủ nghĩa:",
+    "options": [
+      "Đảng Cộng sản Việt Nam chỉ huy trực tiếp sự nghiệp bảo vệ Tổ quốc.",
+      "Đảng Cộng sản Việt Nam là người trực tiếp chiến đấu trong sự nghiệp bảo vệ Tổ quốc.",
+      "Đảng Cộng sản Việt Nam là người kêu gọi mọi tầng lớp nhân dân đứng lên bảo vệ đất nước.",
+      "Đảng Cộng sản Việt Nam là người lãnh đạo sự nghiệp bảo vệ tổ quốc Việt Nam xã hội chủ nghĩa."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Sức mạnh bảo vệ tổ quốc xã hội chủ nghĩa theo tư tưởng Hồ Chí Minh:",
+    "options": [
+      "Là sức mạnh của nền quốc phòng toàn dân, an ninh nhân dân.",
+      "Là sức mạnh tổng hợp, kết hợp sức mạnh dân tộc với sức mạnh thời đại.",
+      "Là sức mạnh của toàn dân, toàn quân.",
+      "Là sức mạnh của lực lượng vũ trang nhân dân, sức mạnh chính trị tinh thần."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Chủ tịch Hồ Chí Minh xác định nghĩa vụ, trách nhiệm của công dân về bảo vệ tổ quốc:",
+    "options": [
+      "Là nghĩa vụ số 1, là trách nhiệm đầu tiên của mọi công dân.",
+      "Là sẵn sàng hy sinh vì Tổ quốc.",
+      "Là nghĩa vụ thiêng liêng, là trách nhiệm của mọi công dân Việt Nam.",
+      "Là nghĩa vụ của mọi công dân."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Theo tư tưởng Hồ Chí Minh thì mục tiêu bảo vệ Tổ quốc là:",
+    "options": [
+      "Độc lập – tự do - hạnh phúc.",
+      "Độc lập dân tộc, dân chủ và giàu mạnh.",
+      "Độc lập dân tộc và CNXH.",
+      "Dân giàu nước mạnh, xã hội công bằng dân chủ văn minh."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Khẳng định nào sau đây là sai:",
+    "options": [
+      "Chiến tranh chỉ mất đi khi những điều kiện sinh ra nó không còn nữa.",
+      "Còn chế độ tư hữu là chiến tranh còn tồn tại.",
+      "Chiến tranh là một hiện tượng vĩnh viễn.",
+      "Có đối kháng giai cấp tất yếu sẽ có chiến tranh."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Chiến tranh là sự kế tục chính trị bằng những biện pháp khác là những biện pháp nào?",
+    "options": [
+      "Bằng đàm phán.",
+      "Bằng quân đội.",
+      "Bằng bạo loạn.",
+      "Bằng bạo lực."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Theo quan điểm của chủ nghĩa Mác-Lê nin thì chiến tranh là:",
+    "options": [
+      "Một hiện tượng chính trị - xã hội có tính lịch sử",
+      "Một hiện tượng tự nhiên - xã hội có tính lịch sử",
+      "Một hiện tượng lịch sử - xã hội có tính lịch sử",
+      "Một hiện tượng lịch sử - tự nhiên có tính lịch sử"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Quân đội nhân dân Việt Nam :",
+    "options": [
+      "Mang bản chất nông dân",
+      "Mang bản chất giai cấp công nhân",
+      "Mang bản chất giai cấp công, nông",
+      "Mang bản chất nhân dân lao động"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Lê nin xác định nguyên tắc đoàn kết quân dân trong xây dựng quân đội là:",
+    "options": [
+      "Đoàn kết gắn bó Hồng quân với nhân dân lao động",
+      "Đoàn kết nhất trí quân dân với lực lượng tiến bộ thế giới",
+      "Đoàn kết thống nhất quân đội với nhân dân",
+      "Đoàn kết thống nhất nhân dân với lực lượng vũ trang"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Theo tư tưởng Hồ Chí Minh, chức năng của quân đội nhân dân Việt Nam là:",
+    "options": [
+      "Đội quân chiến đấu, đội quân công tác và đội quân xây dựng",
+      "Đội quân chiến đấu, đội quân sản xuất, đội quân tuyên truyền",
+      "Đội quân chiến đấu, đội quân công tác, đội quân gìn giữ an ninh trật tự",
+      "Đội quân chiến đấu, đội quân công tác, đội quân lao động sản xuất"
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Quan điểm của chủ nghĩa Mác-Lênin khẳng định chiến tranh xuất hiện từ khi:",
+    "options": [
+      "Xuất hiện và tồn tại mâu thuẫn giữa các tập đoàn người",
+      "Xuất hiện chế độ chiếm hữu tư nhân về tư liệu sản xuất",
+      "Loài người xuất hiện mâu thuẫn trong quá trình sản xuất",
+      "Thế giới xuất hiện các tôn giáo và mâu thuẫn trong xã hội"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Bản chất giai cấp của quân đội theo quan điểm chủ nghĩa Mác – Lê nin là:",
+    "options": [
+      "Bản chất của giai cấp đã tổ chức, nuôi dưỡng và huấn luyện quân đội đó",
+      "Bản chất của nhân dân lao động và giai cấp lãnh đạo đối với quân đội đó",
+      "Bản chất của nhà nước đã nuôi dưỡng và sử dụng quân đội đó",
+      "Bản chất của giai cấp, nhà nước đã tổ chức, nuôi dưỡng và sử dụng quân đội đó"
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Nguồn gốc sâu xa nảy sinh chiến tranh theo quan điểm chủ nghĩa Mác – Lê nin là:",
+    "options": [
+      "Nguồn gốc xã hội",
+      "Nguồn gốc chính trị - xã hội",
+      "Nguồn gốc kinh tế",
+      "Nguồn gốc chính trị"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong bốn nội dung của chủ nghĩa Mác-Lê nin về bảo vệ Tổ quốc xã hội chủ nghĩa là:",
+    "options": [
+      "Bảo vệ Tổ quốc xã hội chủ nghĩa là nhiệm vụ thường xuyên",
+      "Bảo vệ Tổ quốc xã hội chủ nghĩa là một tất yếu khách quan",
+      "Bảo vệ Tổ quốc xã hội chủ nghĩa là cấp thiết trước mắt",
+      "Bảo vệ Tổ quốc xã hội chủ nghĩa là nhiệm vụ cần thiết"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Nội dung nào sau đây là một trong những nguyên tắc cơ bản về xây dựng quân đội kiểu mới của Lê nin?",
+    "options": [
+      "Đảng cộng sản lãnh đạo Hồng quân tăng cường bản chất giai cấp công nhân",
+      "Giữ vững quan điểm giai cấp trong xây dựng quân đội Xô viết",
+      "Tính kỷ luật cao là yếu tố quyết định sức mạnh của Hồng quân",
+      "Quân đội chính quy, hiện đại, trung thành với giai cấp lãnh đạo"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Vai trò lãnh đạo sự nghiệp bảo vệ tổ quốc Việt Nam xã hội chủ nghĩa thuộc về:",
+    "options": [
+      "Quần chúng nhân dân lao động",
+      "Các đoàn thể, các tổ chức chính trị - xã hội",
+      "Đảng cộng sản Việt Nam",
+      "Hệ thống chính trị trong xã hội"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Nguồn gốc trực tiếp nảy sinh chiến tranh theo quan điểm chủ nghĩa Mác – Lê nin là :",
+    "options": [
+      "Nguồn gốc giai cấp",
+      "Nguồn gốc mâu thuẫn",
+      "Nguồn gốc chính trị",
+      "Nguồn gốc xã hội"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Tư tưởng Hồ Chí Minh xác định bảo vệ Tổ quốc là:",
+    "options": [
+      "Nghĩa vụ và trách nhiệm cao cả của công dân",
+      "Nghĩa vụ và trách nhiệm của mọi công dân",
+      "Trách nhiệm và nghĩa vụ của mỗi công dân",
+      "Trách nhiệm và quyền lợi của mọi công dân"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Chủ tịch Hồ Chí Minh đã chỉ rõ tính chất xã hội của chiến tranh là:",
+    "options": [
+      "Chiến tranh chính nghĩa và chiến tranh phi nghĩa",
+      "Chiến tranh là tàn bạo đi ngược lại lịch sử phát triển của loài người",
+      "Chiến tranh cách mạng và chiến tranh phản cách mạng",
+      "Chiến tranh là hiện tượng lịch sử của xã hội loài người"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Xác định thái độ của chúng ta đối với chiến tranh:",
+    "options": [
+      "Phản đối các cuộc chiến tranh quân sự, ủng hộ các cuộc chiến tranh giải phóng",
+      "Ủng hộ chiến tranh chống áp bức, phản đối chiến tranh xâm lược",
+      "Phản đối các cuộc chiến tranh phản cách mạng, ủng hộ chiến tranh cách mạng",
+      "Ủng hộ chiến tranh chính nghĩa, phản đối chiến tranh phi nghĩa"
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Tư tưởng Hồ Chí Minh xác định mục tiêu bảo vệ Tổ quốc xã hội chủ nghĩa là:",
+    "options": [
+      "Độc lập tự do, thống nhất đất nước",
+      "Chống xâm lược, bảo vệ Tổ quốc",
+      "Độc lập dân tộc và chủ nghĩa xã hội",
+      "Tự do độc lập và chủ nghĩa xã hội"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong những nhiệm vụ của quân đội mà Hồ Chí Minh khẳng định:",
+    "options": [
+      "Thiết thực tham gia lao động sản xuất góp phần xây dựng chủ nghĩa xã hội",
+      "Tuyên truyền chính sách của Đảng, Nhà nước cho nhân dân",
+      "Giúp đỡ nhân dân sản xuất, xây dựng cuộc sống ấm no, hạnh phúc",
+      "Làm nòng cốt phát triển kinh tế - xã hội tại nơi đóng quân"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Hồ Chí Minh khẳng định mục đích cuộc chiến tranh của dân ta chống thực dân Pháp xâm lược là :",
+    "options": [
+      "Bảo vệ nhân dân, bảo vệ chế độ, bảo vệ tổ quốc",
+      "Bảo vệ đất nước và chống ách đô hộ của thực dân, đế quốc",
+      "Bảo vệ tính mạng, tài sản của nhân dân, bảo vệ độc lập",
+      "Bảo vệ độc lập, chủ quyền và thống nhất đất nước"
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Quân đội ta mang bản chất cách mạng của giai cấp công nhân đồng thời có:",
+    "options": [
+      "Tính quần chúng nhân dân sâu sắc",
+      "Tính văn hóa dân tộc phong phú đa dạng",
+      "Tính nhân dân, tính dân tộc sâu sắc",
+      "Tính truyền thống dân tộc phổ biến"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Quan hệ của chiến tranh đối với chính trị:",
+    "options": [
+      "Chiến tranh không lệ thuộc vào chính trị",
+      "Chiến tranh nằm ngoài chính trị",
+      "Chiến tranh chi phối tiến trình hoạt động của chính trị",
+      "Chiến tranh là một bộ phận, một phương tiện của chính trị"
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Một trong những nội dung tư tưởng Hồ Chí Minh về sức mạnh bảo vệ Tổ quốc xã hội chủ nghĩa là:",
+    "options": [
+      "Sức mạnh tổng hợp của cả dân tộc, cả nước, kết hợp với sức mạnh thời đại",
+      "Sức mạnh của lực lượng vũ trang nhân dân, sức mạnh an ninh nhân dân",
+      "Sức mạnh của toàn dân, lấy lực lượng vũ trang nhân dân làm nòng cốt",
+      "Sức mạnh tổng hợp của cả dân tộc, cả nước và sức mạnh quốc phòng toàn dân"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Theo tư tưởng Hồ Chí Minh nhất thiết phải sử dụng bạo lực cách mạng để:",
+    "options": [
+      "Xóa bỏ chế độ cũ, xây dựng chế độ mới",
+      "Trấn áp bọn phản động, xây dựng chế độ mới",
+      "Giành chính quyền và giữ chính quyền",
+      "Lật đổ chế độ cũ, thành lập chế độ mới"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Theo quan điểm của chủ nghĩa Mác-Lê nin, bản chất của chiến tranh là:",
+    "options": [
+      "Kế tục mục tiêu chính trị bằng nhiều thủ đoạn",
+      "Thủ đoạn để đạt được mục tiêu chính trị",
+      "Sự tiếp tục của chính trị bằng biện pháp bạo lực",
+      "Biện pháp bạo lực gắn liền với thủ đoạn chính trị"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong những nguyên tắc cơ bản xây dựng quân đội kiểu mới của Lê nin là :",
+    "options": [
+      "Xây dựng quân đội kỷ luật",
+      "Xây dựng quân đội vững vàng",
+      "Xây dựng quân đội chất lượng",
+      "Xây dựng quân đội chính qui"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Theo quan điểm chủ nghĩa Mác-Lê nin thì bảo vệ Tổ quốc xã hội chủ nghĩa phải:",
+    "options": [
+      "Tăng cường xây dựng quân đội gắn với phát triển kinh tế xã hội",
+      "Tăng cường thế trận quốc phòng gắn với chính sách xã hội",
+      "Tăng cường tiềm lực quốc phòng gắn với phát triển kinh tế xã hội",
+      "Tăng cường xây dựng quân đội gắn với hợp tác kinh tế quốc tế"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Quan điểm của chủ nghĩa Mác-Lê nin khẳng định một trong những nguồn gốc xuất hiện và tồn tại của chiến tranh là :",
+    "options": [
+      "Sự xuất hiện và tồn tại của các tôn giáo",
+      "Sự xuất hiện và tồn tại của giai cấp và đối kháng giai cấp",
+      "Sự xuất hiện và tồn tại mâu thuẫn của các tập đoàn người",
+      "Sự xuất hiện và tồn tại mâu thuẫn giữa các dân tộc"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Một trong những quan điểm cơ bản của chủ nghĩa Mác-Lê nin về bảo vệ Tổ quốc xã hội chủ nghĩa là:",
+    "options": [
+      "Quần chúng nhân dân lãnh đạo mọi mặt sự nghiệp bảo vệ tổ quốc xã hội chủ nghĩa",
+      "Lực lượng vũ trang lãnh đạo mọi mặt sự nghiệp bảo vệ tổ quốc xã hội chủ nghĩa",
+      "Nhà nước lãnh đạo sự nghiệp bảo vệ tổ quốc xã hội chủ nghĩa",
+      "Đảng cộng sản lãnh đạo mọi mặt sự nghiệp bảo vệ Tổ quốc xã hội chủ nghĩa"
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Hồ Chí Minh xác định vai trò của Đảng trong sự nghiệp bảo vệ Tổ quốc xã hội chủ nghĩa:",
+    "options": [
+      "Đảng cộng sản Việt Nam lãnh đạo sự nghiệp bảo vệ Tổ quốc Việt Nam xã hội chủ nghĩa",
+      "Đảng cộng sản Việt Nam tiên phong trong sự nghiệp bảo vệ Tổ quốc.",
+      "Đảng cộng sản Việt Nam kêu gọi mọi tầng lớp nhận dân đứng lên bảo vệ Tổ quốc",
+      "Đảng cộng sản Việt Nam chỉ đạo sự nghiệp bảo vệ Tổ quốc Việt Nam xã hội chủ nghĩa"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Quan hệ của chính trị đối với chiến tranh:",
+    "options": [
+      "Chính trị chi phối toàn bộ quá trình và quyết định một thời đoạn của chiến tranh",
+      "Chính trị là một bộ phận quyết định mục tiêu của toàn bộ cuộc chiến tranh",
+      "Chính trị chi phối và quyết định toàn bộ tiến trình và kết cục của chiến tranh",
+      "Chính trị chi phối toàn bộ nhưng không làm gián đoạn quá trình chiến tranh"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Hồ Chí Minh khẳng định sự ra đời của quân đội nhân dân Việt Nam là:",
+    "options": [
+      "Một tất yếu có tính quy luật trong đấu tranh giai cấp, đấu tranh dân tộc ở Việt Nam",
+      "Một hiện tượng ngẫu nhiên trong quá trình cách mạng, giải phóng dân tộc ở Việt Nam",
+      "Một sự kế thừa trong lịch sử chống giặc ngoại xâm dựng nước và giữ nước ở Việt Nam",
+      "Một hiện tượng tự phát do đòi hỏi của chiến tranh cách mạng ở Việt Nam"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Nội dung nào sau đây thể hiện Tư tưởng Hồ Chí Minh về kháng chiến phải dựa vào sức mình là chính?",
+    "options": [
+      "Ta phải tự đứng lên kháng chiến với tất cả khả năng của dân tộc để mưu cầu tự do, hạnh phúc cho nhân dân",
+      "Kháng chiến là để giải phóng cho ta nên chúng ta phải tự làm lấy dưới sự lãnh đạo của Đảng cộng sản Việt Nam",
+      "Phải đem sức ta mà giải phóng cho ta, đồng thời phải hết sức tranh thủ sự đồng tình giúp đỡ của quốc tế",
+      "Cả nước đồng lòng, nhất tề đứng lên để giành độc lập dân tộc, giải phóng nhân dân khỏi ách áp bức, bóc lột của chủ nghĩa thực dân"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Để xây dựng nền quốc phòng toàn dân, an ninh nhân dân hiện nay, chúng ta phải thực hiện biện pháp nào sau đây?",
+    "options": [
+      "Tăng cường giáo dục, phổ biến pháp luật.",
+      "Tập trung xây dựng các tổ chức chính trị - xã hội.",
+      "Thường xuyên thực hiện giáo dục quốc phòng, an ninh.",
+      "Tất cả đều sai."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong những đặc trưng của nền quốc phòng toàn dân, an ninh nhân dân là:",
+    "options": [
+      "Nền quốc phòng, an ninh vì dân, của dân, do dân.",
+      "Nền quốc phòng, an ninh mang bản chất giai cấp nông dân.",
+      "Nền quốc phòng, an ninh bảo vệ quyền lợi của giai cấp cầm quyền.",
+      "Nền quốc phòng, an ninh “phi chính trị\"."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Nội dung xây dựng tiềm lực chính trị, tinh thần là:",
+    "options": [
+      "Xây dựng khối đại đoàn kết toàn dân; nâng cao cảnh giác cách mạng; giữ vững ổn định chính trị, trật tự an toàn xã hội và thực hiện tốt giáo dục quốc phòng, an ninh.",
+      "Xây dựng nền kinh tế phát triển vững mạnh.",
+      "Xây dựng nền văn hóa tiên tiến, rộng mở.",
+      "Xây dựng tiềm lực quân sự vững chắc."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Xây dựng tiềm lực khoa học công nghệ của nền quốc phòng toàn dân - an ninh nhân dân là:",
+    "options": [
+      "Tạo nên khả năng về vũ khí trang bị kỹ thuật để phòng thủ đất nước.",
+      "Tạo nên khả năng về khoa học, công nghệ của quốc gia có thể khai thác, phục vụ quốc phòng và an ninh.",
+      "Tạo nên khả năng huy động đội ngũ cán bộ khoa học phục vụ quốc phòng - an ninh.",
+      "Tạo ra khả năng ứng dụng kết quả nghiên cứu khoa học công nghệ vào quốc phòng - an ninh."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Quá trình hiện đại hóa nền quốc phòng toàn dân, an ninh nhân dân phải gắn liền với:",
+    "options": [
+      "Công nghiệp hóa, hiện đại hóa đất nước.",
+      "Tiềm lực khoa học công nghệ của nước ta.",
+      "Hiện đại hóa nền kinh tế nước nhà.",
+      "Hiện đại hóa quân sự, an ninh."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "“Nền quốc phòng toàn dân, an ninh nhân dân được xây dựng toàn diện và từng bước hiện đại là một trong những nội dung của:",
+    "options": [
+      "Đặc điểm nền quốc phòng toàn dân, an ninh nhân dân.",
+      "Nhiệm vụ xây dựng nền quốc phòng toàn dân, an ninh nhân dân.",
+      "Mục đích xây dựng nền quốc phòng toàn dân, an ninh nhân dân.",
+      "Đặc trưng nền quốc phòng toàn dân, an ninh nhân dân."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Chọn cụm từ đúng điền vào chỗ trống trong câu sau: \"Trong khi đặt trọng tâm vào nhiệm vụ xây dựng chủ nghĩa xã hội, chúng ta không một chút lơi lỏng nhiệm vụ bảo vệ Tổ quốc, luôn luôn coi trọng quốc phòng - an ninh, coi đó là ... gắn bó chặt chẽ\".",
+    "options": [
+      "Nhiệm vụ sách lược.",
+      "Nhiệm vụ cấp bách.",
+      "Nhiệm vụ chiến lược.",
+      "Nhiệm vụ."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong những mục đích xây dựng nền quốc phòng toàn dân, an ninh nhân dân vững mạnh là:",
+    "options": [
+      "Tạo thế chủ động cho sự nghiệp xây dựng và bảo vệ Tổ quốc.",
+      "Tạo ra những cơ sở vật chất nâng cao mức sống cho lực lượng vũ trang.",
+      "Tạo nên khả năng về vũ khí trang bị kỹ thuật để phòng thủ đất nước.",
+      "Tạo ra môi trường hòa bình để phát triển đất nước theo định hướng xã hội chủ nghĩa."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Nội dung xây dựng nền quốc phòng toàn dân - an ninh nhân dân là:",
+    "options": [
+      "Xây dựng nên dân chủ xã hội chủ nghĩa.",
+      "Xây dựng và củng cố tổ chức Đảng, nhà nước và các đoàn thể chính trị, xã hội.",
+      "Xây dựng tiềm lực và thế trận quốc phòng - an ninh.",
+      "Xây dựng khối đại đoàn kết toàn dân tộc."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Trong nội dung xây dựng tiềm lực quốc phòng - an ninh, xây dựng tiềm lực kinh tế là gì?",
+    "options": [
+      "Là tập trung xây dựng lĩnh vực công nghiệp quốc phòng.",
+      "Là khả năng về kinh tế của đất nước có thể khai thác, huy động nhằm phục vụ cho quốc phòng, an ninh.",
+      "Là tăng cường phân bổ ngân sách nhà nước cho lĩnh vực quốc phòng - an ninh.",
+      "Là tập trung xây dựng kinh tế vĩ mô."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Tiềm lực quốc phòng - an ninh được thể hiện ở tất cả các lĩnh vực đời sống xã hội nhưng tập trung ở:",
+    "options": [
+      "Tiềm lực chính trị, tinh thần, khoa học và công nghệ.",
+      "Tiềm lực kinh tế, quân sự, an ninh.",
+      "Tiềm lực công nghiệp quốc phòng, khoa học quân sự.",
+      "Cả a và b đều đúng."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Tiềm lực quốc phòng, an ninh là:",
+    "options": [
+      "Khả năng về của cải vật chất có thể huy động để thực hiện nhiệm vụ quốc phòng, an ninh.",
+      "Khả năng về nhân lực, vật lực, tài chính có thể huy động để thực hiện nhiệm vụ quốc phòng, an ninh.",
+      "Khả năng về vũ khí trang bị có thể huy động phục vụ cho nhiệm vụ quốc phòng, an ninh.",
+      "Khả năng về phương tiện kỹ thuật có thể huy động thực hiện nhiệm vụ quốc phòng, an ninh."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Một trong những nội dung xây dựng thế trận quốc phòng toàn dân an ninh nhân dân là:",
+    "options": [
+      "Tổ chức phòng thủ dân sự, kết hợp cải tạo địa hình với xây dựng hạ tầng và các công trình quốc phòng - an ninh.",
+      "Tổ chức phòng thủ dân sự bảo đảm an toàn cho người.",
+      "Tổ chức phòng thủ dân sự, chủ động tiến công tiêu diệt địch.",
+      "Tổ chức phòng thủ dân sự bảo đảm an toàn cho người và của cải vật chất."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Một trong những nội dung xây dựng nền quốc phòng toàn dân an ninh nhân dân là:",
+    "options": [
+      "Xây dựng nền dân chủ xã hội chủ nghĩa.",
+      "Xây dựng và củng cố hệ thống chính trị.",
+      "Xây dựng khối đại đoàn kết toàn dân.",
+      "Xây dựng tiềm lực quốc phòng, an ninh."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Một trong những nội dung xây dựng thế trận quốc phòng toàn dân an ninh nhân dân:",
+    "options": [
+      "Phân vùng chiến lược, xây dựng hậu phương chiến lược.",
+      "Phân vùng chiến lược, xây dựng các vùng dân cư.",
+      "Phân vùng chiến lược, bố trí lực lượng quân sự.",
+      "Phân vùng chiến lược, xây dựng các trận địa phòng thủ."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Luật Quốc phòng của nước Cộng hòa xã hội chủ nghĩa Việt Nam được ban hành từ năm nào?",
+    "options": [
+      "Năm 2016.",
+      "Năm 2017.",
+      "Năm 2018.",
+      "Năm 2019."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Hai nhiệm vụ chiến lược của cách mạng Việt Nam hiện nay là:",
+    "options": [
+      "Xây dựng phát triển kinh tế và bảo vệ vững chắc độc lập dân tộc.",
+      "Bảo vệ Tổ quốc xã hội chủ nghĩa và xây dựng con người xã hội chủ nghĩa.",
+      "Xây dựng chủ nghĩa xã hội và bảo vệ Tổ quốc xã hội chủ nghĩa.",
+      "Bảo vệ độc lập dân tộc và xây dựng chủ nghĩa xã hội."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Lực lượng quốc phòng, an ninh của nền quốc phòng toàn dân, an ninh nhân dân bao gồm:",
+    "options": [
+      "Lực lượng toàn dân và lực lượng vũ trang nhân dân.",
+      "Lực lượng quân đội nhân dân và công an nhân dân.",
+      "Lực lượng toàn dân và lực lượng dự bị động viên.",
+      "Lực lượng chính trị và lực lượng quân sự, công an."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Tiềm lực chính trị tinh thần trong nội dung xây dựng nền quốc phòng toàn dân là:",
+    "options": [
+      "Khả năng về chính trị tinh thần của xã hội để thực hiện nhiệm vụ quốc phòng, an ninh và sẵn sàng chiến đấu.",
+      "Khả năng về chính trị tinh thần có thể huy động để thực hiện nhiệm vụ quốc phòng, an ninh.",
+      "Khả năng về chính trị tinh thần có thể huy động để tự vệ chống lại mọi kẻ thù xâm lược.",
+      "Khả năng về chính trị tinh thần của nhân dân có thể huy động được để chiến đấu chống quân xâm lược."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "“Nâng cao ý thức, trách nhiệm công dân cho sinh viên trong xây dựng nền quốc phòng toàn dân, an ninh nhân dân” là một trong những nội dung của:",
+    "options": [
+      "Xây dựng tiềm lực quốc phòng, an ninh ngày càng vững mạnh.",
+      "Nhiệm vụ xây dựng nền quốc phòng toàn dân, an ninh nhân dân.",
+      "Biện pháp xây dựng nên quốc phòng toàn dân, an ninh nhân dân.",
+      "Phương hướng xây dựng nền quốc phòng toàn dân, an ninh nhân dân."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Để xây dựng nền quốc phòng toàn dân, an ninh nhân dân, chúng ta phải thực hiện biện pháp nào sau đây?",
+    "options": [
+      "Tăng cường giáo dục, phổ biến pháp luật.",
+      "Tập trung xây dựng các tổ chức chính trị - xã hội.",
+      "Thường xuyên thực hiện giáo dục quốc phòng, an ninh.",
+      "Tất cả đều sai."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong những đặc trưng của nền quốc phòng toàn dân, an ninh nhân dân là:",
+    "options": [
+      "Nền quốc phòng, an ninh vì dân, của dân, do dân.",
+      "Nền quốc phòng, an ninh mang bản chất giai cấp nông dân.",
+      "Nền quốc phòng, an ninh bảo vệ quyền lợi của giai cấp cầm quyền.",
+      "Nền quốc phòng, an ninh “phi chính trị\"."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Nội dung xây dựng tiềm lực chính trị, tinh thần là:",
+    "options": [
+      "Xây dựng khối đại đoàn kết toàn dân; nâng cao cảnh giác cách mạng; giữ vững ổn định chính trị, trật tự an toàn xã hội và thực hiện tốt giáo dục quốc phòng, an ninh.",
+      "Xây dựng nền kinh tế phát triển vững mạnh.",
+      "Xây dựng nền văn hóa tiên tiến, rộng mở.",
+      "Xây dựng tiềm lực quân sự vững chắc."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Xây dựng tiềm lực khoa học công nghệ của nền quốc phòng toàn dân an ninh nhân dân là:",
+    "options": [
+      "Tạo nên khả năng về vũ khí trang bị kỹ thuật để phòng thủ đất nước.",
+      "Tạo nên khả năng về khoa học, công nghệ của quốc gia có thể khai thác, phục vụ quốc phòng và an ninh.",
+      "Tạo nên khả năng huy động đội ngũ cán bộ khoa học phục vụ quốc phòng - an ninh.",
+      "Tạo ra khả năng ứng dụng kết quả nghiên cứu khoa học công nghệ vào quốc phòng - an ninh."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Quá trình hiện đại hóa nền quốc phòng toàn dân, an ninh nhân dân phải gắn liền với:",
+    "options": [
+      "Công nghiệp hóa, hiện đại hóa đất nước.",
+      "Tiềm lực khoa học công nghệ của nước ta.",
+      "Hiện đại hóa nền kinh tế nước nhà.",
+      "Hiện đại hóa quân sự, an ninh."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "“Nền quốc phòng toàn dân, an ninh nhân dân được xây dựng toàn diện và từng bước hiện đại là một trong những nội dung của:",
+    "options": [
+      "Đặc điểm nền quốc phòng toàn dân, an ninh nhân dân.",
+      "Nhiệm vụ xây dựng nền QPTD, an ninh nhân dân.",
+      "Mục đích xây dựng nền quốc phòng toàn dân, an ninh nhân dân.",
+      "Đặc trưng nền quốc phòng toàn dân, an ninh nhân dân."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Chọn cụm từ đúng điền vào chỗ trống trong câu sau: \"Trong khi đặt trọng tâm vào nhiệm vụ xây dựng chủ nghĩa xã hội, chúng ta không một chút lơi lỏng nhiệm vụ bảo vệ Tổ quốc, luôn luôn coi trọng quốc phòng - an ninh, coi đó là ... gắn bó chặt chẽ\".",
+    "options": [
+      "Nhiệm vụ sách lược.",
+      "Nhiệm vụ cấp bách.",
+      "Nhiệm vụ.",
+      "Nhiệm vụ chiến lược."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Luật Quốc phòng của nước Cộng hòa xã hội chủ nghĩa Việt Nam được ban hành từ năm nào?",
+    "options": [
+      "Năm 2016.",
+      "Năm 2017.",
+      "Năm 2019.",
+      "Năm 2018"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong những nội dung xây dựng nền quốc phòng toàn dân - an ninh nhân dân là:",
+    "options": [
+      "Xây dựng nền dân chủ xã hội chủ nghĩa.",
+      "Xây dựng và củng cố tổ chức Đảng, nhà nước và các đoàn thể chính trị, xã hội.",
+      "Xây dựng tiềm lực và thế trận quốc phòng - an ninh.",
+      "Xây dựng khối đại đoàn kết toàn dân tộc."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Trong nội dung xây dựng tiềm lực quốc phòng - xây dựng tiềm lực kinh tế là gì?",
+    "options": [
+      "Là tập trung xây dựng lĩnh vực công nghiệp quốc phòng.",
+      "Là khả năng về kinh tế của đất nước có thể khai thác, huy động nhằm phục vụ cho quốc phòng, an ninh.",
+      "Là tăng cường phân bổ ngân sách nhà nước cho lĩnh vực quốc phòng- an ninh.",
+      "Là tập trung xây dựng kinh tế vĩ mô."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Tiềm lực quốc phòng - an ninh được thể hiện ở tất cả các lĩnh vực đời sống xã hội nhưng tập trung ở:",
+    "options": [
+      "Tiềm lực chính trị, tinh thần, khoa học và công nghệ.",
+      "Tiềm lực kinh tế, quân sự, an ninh.",
+      "Tiềm lực công nghiệp quốc phòng, khoa học quân sự.",
+      "Cả a và b đều đúng."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Tiềm lực quốc phòng, an ninh là:",
+    "options": [
+      "Khả năng về của cải vật chất có thể huy động để thực hiện nhiệm vụ quốc phòng, an ninh.",
+      "Khả năng về nhân lực, vật lực, tài chính có thể huy động để thực hiện nhiệm vụ quốc phòng, an ninh.",
+      "Khả năng về vũ khí trang bị có thể huy động phục vụ cho nhiệm vụ quốc phòng, an ninh.",
+      "Khả năng về phương tiện kỹ thuật có thể huy động thực hiện nhiệm vụ quốc phòng, an ninh."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Một trong những nội dung xây dựng thế trận quốc phòng toàn dân an ninh nhân dân là:",
+    "options": [
+      "Tổ chức phòng thủ dân sự, kết hợp cải tạo địa hình với xây dựng hạ tầng và các công trình quốc phòng - an ninh.",
+      "Tổ chức phòng thủ dân sự bảo đảm an toàn cho người.",
+      "Tổ chức phòng thủ dân sự, chủ động tiến công tiêu diệt địch.",
+      "Tổ chức phòng thủ dân sự bảo đảm an toàn cho người và của cải vật chất."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Trong xây dựng tiềm lực quốc phòng, an ninh, tiềm lực nào tạo sức mạnh vật chất cho nền quốc phòng toàn dân, an ninh nhân dân, là cơ sở vật chất của các tiềm lực khác",
+    "options": [
+      "Tiềm lực khoa học, công nghệ.",
+      "Tiềm lực chính trị, tinh thần.",
+      "Tiềm lực kinh tế.",
+      "Tiềm lực quân sự, an ninh."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong những nội dung xây dựng thế trận quốc phòng toàn dân an ninh nhân dân là:",
+    "options": [
+      "Phân vùng chiến lược, xây dựng hậu phương chiến lược.",
+      "Phân vùng chiến lược, xây dựng các vùng dân cư.",
+      "Phân vùng chiến lược, bố trí lực lượng quân sự.",
+      "Phân vùng chiến lược, xây dựng các trận địa phòng thủ."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Luật Quốc phòng của nước Cộng hòa xã hội chủ nghĩa Việt Nam có hiệu lực từ khi nào?",
+    "options": [
+      "Năm 1/1/2018.",
+      "Năm 1/1/2019.",
+      "Năm 1/1/2020.",
+      "Năm 1/1/2021."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Hai nhiệm vụ chiến lược của cách mạng Việt Nam hiện nay là:",
+    "options": [
+      "Xây dựng phát triển kinh tế và bảo vệ vững chắc độc lập dân tộc.",
+      "Bảo vệ tổ quốc xã hội chủ nghĩa và xây dựng con người xã hội chủ nghĩa.",
+      "Xây dựng chủ nghĩa xã hội và bảo vệ tổ quốc xã hội chủ nghĩa.",
+      "Bảo vệ độc lập dân tộc và xây dựng chủ nghĩa xã hội."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Lực lượng quốc phòng, an ninh của nền quốc phòng toàn dân, an ninh nhân dân bao gồm:",
+    "options": [
+      "Lực lượng toàn dân và lực lượng vũ trang nhân dân.",
+      "Lực lượng quân đội nhân dân và công an nhân dân.",
+      "Lực lượng toàn dân và lực lượng dự bị động viên.",
+      "Lực lượng chính trị và lực lượng quân sự, công an."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Tiềm lực chính trị tinh thần trong nội dung xây dựng nền quốc phòng toàn dân là:",
+    "options": [
+      "Khả năng về chính trị tinh thần của xã hội để thực hiện nhiệm vụ quốc phòng, an ninh và sẵn sàng chiến đấu.",
+      "Khả năng về chính trị tinh thần có thể huy động để thực hiện nhiệm vụ quốc phòng, an ninh",
+      "Khả năng về chính trị tinh thần có thể huy động để tự vệ chống lại mọi kẻ thù xâm lược.",
+      "Khả năng về chính trị tinh thần của nhân dân có thể huy động được để chiến đấu chống quân xâm lược."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "“Nâng cao ý thức, trách nhiệm công dân cho sinh viên trong xây dựng nền quốc phòng toàn dân, an ninh nhân dân là một trong những nội dung của:",
+    "options": [
+      "Xây dựng tiềm lực quốc phòng, an ninh ngày càng vững mạnh.",
+      "Nhiệm vụ xây dựng nền quốc phòng toàn dân, an ninh nhân dân.",
+      "Biện pháp xây dựng nền quốc phòng toàn dân, an ninh nhân dân.",
+      "Phương hướng xây dựng nền quốc phòng toàn dân, an ninh nhân dân."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Về vị trí của nền quốc phòng toàn dân, an ninh nhân dân, Đảng ta khẳng định: Luôn luôn coi trọng quốc phòng, an ninh coi đó là.",
+    "options": [
+      "Nhiệm vụ quan trọng",
+      "Nhiệm vụ chiến lược",
+      "Nhiệm vụ hàng đầu",
+      "Nhiệm vụ trọng tâm"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Hai nhiệm vụ chiến lược của cách mạng Việt Nam hiện nay là:",
+    "options": [
+      "Xây dựng phát triển kinh tế và bảo vệ vững chắc độc lập dân tộc",
+      "Bảo vệ tổ quốc xã hội chủ nghĩa và xây dựng đất nước xã hội chủ nghĩa",
+      "Xây dựng chủ nghĩa xã hội và bảo vệ Tổ quốc xã hội chủ nghĩa",
+      "Bảo vệ độc lập dân tộc và xây dựng chủ nghĩa xã hội"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong những đặc trưng của nền quốc phòng toàn dân, an ninh nhân dân:",
+    "options": [
+      "Là nền quốc phòng, an ninh bảo vệ quyền và lợi ích của nhân dân",
+      "Là nền quốc phòng, an ninh mang tính giai cấp, nhân dân sâu sắc",
+      "Là nền quốc phòng, an ninh vì dân, của dân và do nhân dân tiến hành",
+      "Là nền quốc phòng do nhân dân xây dựng, mang tính nhân dân sâu sắc"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Sức mạnh của nền quốc phòng toàn dân, an ninh nhân dân, ở nước ta là:",
+    "options": [
+      "Sức mạnh do các yếu tố chính trị, kinh tế, văn hóa, khoa học",
+      "Sức mạnh tổng hợp do nhiều yếu tố tạo thành",
+      "Sức mạnh của cả hệ thống chính trị trong nước",
+      "Sức mạnh của toàn dân tộc kết hợp với sức mạnh thời đại"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Một trong những nội dung xây dựng thế trận quốc phòng toàn dân, an ninh nhân dân là:",
+    "options": [
+      "Tổ chức phòng thủ quân sự, kết hợp với chủ động tiến công tiêu diệt địch",
+      "Tổ chức phòng thủ dân sự, kết hợp với hệ thống điểm tựa vững chắc",
+      "Tổ chức phòng thủ dân sự, kết hợp cải tạo địa hình với xây dựng hạ tầng",
+      "Tổ chức phòng thủ quân sự, kết hợp với các biện pháp phòng chống địch tiến công"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Quá trình hiện đại hóa nền quốc phòng toàn dân, an ninh nhân dân phải gắn liền với:",
+    "options": [
+      "Công nghiệp hóa, hiện đại hóa đất nước",
+      "Tiềm lực khoa học công nghệ của nước ta",
+      "Hiện đại hóa nền kinh tế nước nhà",
+      "Hiện đại hóa quân sự, an ninh"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Một trong những mục đích xây dựng nền quốc phòng toàn dân, an ninh nhân dân vững mạnh là:",
+    "options": [
+      "Tạo ra những cơ sở vật chất nâng cao đời sống cho lực lượng vũ trang",
+      "Tạo thế chủ động cho sự nghiệp xây dựng và bảo vệ Tổ quốc",
+      "Tạo ra tiềm lực quân sự để phòng thủ, bảo vệ vững chắc Tổ quốc",
+      "Tạo ra môi trường hòa bình để phát triển kinh tế đất nước"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Để xây dựng nền quốc phòng toàn dân, an ninh nhân dân hiện nay, chúng ta phải thực hiện biện pháp nào sau đây?",
+    "options": [
+      "Thường xuyên giáo dục ý thức trách nhiệm của mọi người",
+      "Tăng cường vai trò của các tổ chức quần chúng",
+      "Thường xuyên thực hiện giáo dục quốc phòng, an ninh",
+      "Phát huy vai trò của các cơ quan đoàn thể, trách nhiệm của công dân"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong những nội dung xây dựng nền quốc phòng toàn dân an ninh nhân dân là:",
+    "options": [
+      "Xây dựng nền dân chủ xã hội chủ nghĩa",
+      "Xây dựng và củng cố hệ thống chính trị",
+      "Xây dựng khối đại đoàn kết toàn dân",
+      "Xây dựng tiềm lực quốc phòng, an ninh"
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "“Nền quốc phòng toàn dân, an ninh nhân dân được xây dựng toàn diện và từng bước hiện đại là một trong những nội dung của:",
+    "options": [
+      "Đặc điểm nền quốc phòng toàn dân, an ninh nhân dân",
+      "Nhiệm vụ xây dựng nền quốc phòng toàn dân, an ninh nhân dân",
+      "Mục đích xây dựng nền quốc phòng toàn dân, an ninh nhân dân",
+      "Đặc trưng nên quốc phòng toàn dân, an ninh nhân dân"
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Lực lượng quốc phòng, an ninh của nền quốc phòng toàn dân, an ninh nhân dân bao gồm:",
+    "options": [
+      "Lực lượng toàn dân, lực lượng vũ trang nhân dân",
+      "Lực lượng quân đội nhân dân và công an nhân dân",
+      "Lực lượng toàn dân và lực lượng dự bị động viên",
+      "Lực lượng chính trị và lực lượng quân sự, công an"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Một trong những đặc trưng của nền quốc phòng toàn dân, an ninh nhân dân là:",
+    "options": [
+      "Nền quốc phòng toàn dân gắn chặt với, sức mạnh đoàn kết của toàn dân",
+      "Nền quốc phòng, an ninh kết hợp truyền thống với hiện đại",
+      "Nền quốc phòng toàn dân gắn chặt với nền an ninh nhân dân",
+      "Nền quốc phòng, an ninh dân tộc kết hợp với sức mạnh thời đại"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Tiềm lực chính trị tinh thần trong nội dung xây dựng nền quốc phòng toàn dân là:",
+    "options": [
+      "Khả năng về chính trị tinh thần của xã hội để thực hiện nhiệm vụ quốc phòng, an ninh và sẵn sang chiến đấu",
+      "Khả năng về chính trị tinh thần có thể huy động để thực hiện nhiệm vụ quốc phòng, an ninh",
+      "Khả năng về chính trị tinh thần có thể huy động để tự vệ chống lại mọi kẻ thù xâm lược",
+      "Khả năng về chính trị tinh thần của nhân dân có thể huy động được để chiến đấu chống quân xâm lược"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Một trong những nội dung xây dựng thế trận quốc phòng toàn dân, an ninh nhân dân:",
+    "options": [
+      "Xây dựng khu vực phòng thủ tỉnh (thành phố)",
+      "Xây dựng lực lượng găn với các vùng dân cư",
+      "Xây dựng công trình quốc phòng, an ninh vững chắc",
+      "Xây dựng vùng dân cư gắn với các trận địa phòng thủ"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "“ Nâng cao ý thức, trách nhiệm công dân cho sinh viên trong xây dựng nền quốc phòng toàn dân, an ninh nhân dân là một trong những nội dung của:",
+    "options": [
+      "Xây dựng tiềm lực quốc phòng, an ninh ngày càng vững mạnh",
+      "Nhiệm vụ xây dựng nền quốc phòng toàn dân, an ninh nhân dân",
+      "Biện pháp xây dựng nền quốc phòng toàn dân, an ninh nhân dân",
+      "Phương pháp xây dựng nền quốc phòng toàn dân, an ninh nhân dân"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "“Nền quốc phòng toàn dân, an ninh nhân dân chỉ có mục đích duy nhất là tự vệ chính đáng là một nội dung của:",
+    "options": [
+      "Khái niệm nền quốc phòng toàn dân, an ninh nhân dân",
+      "Đặc trưng nền quốc phòng toàn dân, an ninh nhân dân",
+      "Vị trí nền quốc phòng toàn dân, an ninh nhân dân",
+      "Đặc điểm nền quốc phòng toàn dân, an ninh nhân dân"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Tiềm lực quốc phòng, an ninh là:",
+    "options": [
+      "Khả năng về của cải vật chất có thể huy động để thực hiện nhiệm vụ quốc phòng, an ninh",
+      "Khả năng về nhân lực, vật lực, tài chính có thể huy động để thực hiện nhiệm vụ quốc phòng, an ninh",
+      "Khả năng về vũ khí trang bị có thể huy động phục vụ cho nhiệm vụ quốc phòng, an ninh",
+      "Khả năng về phương tiện kỹ thuật có thể huy động thực hiện nhiệm vụ quốc phòng, an ninh"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "“Phân vùng chiến lược về quốc phòng, an ninh kết hợp với vùng kinh tế trên cơ sở quy hoạch các vùng dân cư theo nguyên tắc bảo vệ đi đôi với xây dựng đất nước là một nội dung của:",
+    "options": [
+      "Xây dựng thế trận quốc phòng toàn dân, an ninh nhân dân",
+      "Biện pháp xây dưng nền quốc phòng toàn dân, an ninh nhân dân",
+      "Nhiệm vụ xây dưng nền quốc phòng toàn dân, an ninh nhân dân",
+      "Xây dựng tiềm lực kinh tế của quốc phòng toàn dân, an ninh nhân dân"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Trong xây dựng tiềm lực quốc phòng an ninh, tiềm lực chính trị tinh thần là:",
+    "options": [
+      "Nhân tố chủ yếu tạo nên sức mạnh quốc phòng, an ninh",
+      "Yếu tố hàng đầu tạo nên sức mạnh quốc phòng, an ninh",
+      "Nhân tố cơ bản tạo nên sức mạnh của quốc phòng, an ninh",
+      "Yếu tố quan trọng trong sự nghiệp bảo vệ Tổ quốc"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Xây dựng tiềm lực khoa học công nghệ của nền quốc phòng toàn dân, an ninh nhân dân là:",
+    "options": [
+      "Tạo nên khả năng về vũ khí trang bị kỹ thuật để phòng thủ đất nước",
+      "Tạo nên khả năng về khoa học công nghệ của quốc gia để khai thác phục vụ quốc phòng, an ninh",
+      "Tạo nên khả năng huy động đội ngũ cán bộ khoa học kỹ thuật phục vụ quốc phòng, an ninh",
+      "Tạo ra khả năng ứng dụng kết quả nghiên cứu khoa học công nghệ vào quốc phòng, an ninh"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "“Nền quốc phòng toàn dân là sức mạnh quốc phòng của đất nước được xây dựng trên nền tảng nhân lực, vật lực, tinh thần mang tính chất toàn dân, toàn diện, độc lập, tự chủ, tự cường là nội dung của:",
+    "options": [
+      "Nhiệm vụ xây dựng nền quốc phòng toàn dân",
+      "Đặc trưng nền quốc phòng toàn dân",
+      "Khái niệm nền quốc phòng toàn dân",
+      "Quan điểm xây dưng nền quốc phòng toàn dân"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Tiềm lực kinh tế trong nội dung xây dựng tiềm lực quốc phòng toàn dân, an ninh nhân dân:",
+    "options": [
+      "Là điều kiện tạo sức mạnh vật chất cho nền quốc phòng toàn dân, an ninh nhân dân",
+      "Là điều kiện vật chất bảo đảm cho xây dựng lực lượng vũ trang và thế trận quốc phòng",
+      "Là điều kiện vật chất để phát triển nền quốc phòng toàn dân, an ninh nhân dân hiện đại",
+      "Là điều kiện vật chất cho xây dựng thế trận quốc phòng toàn dân và an ninh nhân dân"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "“Tăng cường sự lãnh đạo của Đảng, sự quản lý của Nhà nước, trách nhiệm triển khai thực hiện của cơ quan, tổ chức và nhân dân đối với xây dựng nền quốc phòng toàn dân, an ninh nhân dân là một nội dung của:",
+    "options": [
+      "Nhiệm vụ xây dựng nền quốc phòng toàn dân, an ninh nhân dân",
+      "Biện pháp xây dựng nền quốc phòng toàn dân, an ninh nhân dân",
+      "Yêu cầu xây dựng nền quốc phòng toàn dân, an ninh nhân dân",
+      "Nội dung xây dựng nền quốc phòng toàn dân, an ninh nhân dân"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Trong xây dưng tiềm lực quốc phòng, an ninh, tiềm lực nào tạo sức mạnh vật chất cho nền quốc phòng toàn dân, an ninh nhân dân, là cơ sở vật chất của các tiềm lực khác?",
+    "options": [
+      "Tiềm lực khoa học, công nghệ",
+      "Tiềm lực chính trị, tinh thần",
+      "Tiềm lực kinh tế",
+      "Tiềm lực quân sự, an ninh"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "“Năng lực lãnh đạo của Đảng, quản lý điều hành của Nhà nước; ý chí quyết tâm của nhân dân, của các lực lượng vũ trang nhân dân sẵn sàng đáp ứng yêu cầu thực hiện nhiệm vụ quốc phòng, an ninh, bảo vệ Tổ quốc” là biểu hiện của:",
+    "options": [
+      "Ý chí quyết tâm bảo vệ Tổ quốc",
+      "Tiềm lực chính trị, tinh thần",
+      "Sự vững mạnh về quốc phòng, an ninh",
+      "Tiềm lực quân sự, an ninh"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Một trong những nội dung xây dựng thế trận quốc phòng toàn dân, an ninh nhân dân là: Phân vùng chiến lược về quốc phòng, an ninh kết hợp với.",
+    "options": [
+      "bảo toàn lực lượng",
+      "quy hoạch dân cư",
+      "xây dựng các phương án phòng thủ",
+      "vùng kinh tế, dân cư"
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "“ Tạo sức mạnh tổng hợp của đất nước cả về chính trị, quân sự, an ninh, kinh tế, văn hóa, xã hội, khoa học, công nghệ để giữ vững hòa bình, ổn định, đẩy lùi, ngăn chặn nguy cơ chiến tranh, sẵn sang đánh thắng chiến tranh xâm lược dưới mọi hình thức và quy mô là nội dung của:",
+    "options": [
+      "Đặc trưng của nền quốc phòng toàn dân, an ninh nhân dân",
+      "Vị trí của nền quốc phòng toàn dân, an ninh nhân dân",
+      "Nhiệm vụ xây dựng nền quốc phòng toàn dân, an ninh nhân dân",
+      "Mục đích xây dựng nền quốc phòng toàn dân, an ninh nhân dân"
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Trong xây dưng tiềm lực quốc phòng, an ninh, tiềm lực nào là biểu hiện tập trung, trực tiếp sức mạnh quân sự, an ninh của đất nước, giữ vai trò nòng cốt để bảo vệ Tổ quốc?",
+    "options": [
+      "Tiềm lực quân sự, an ninh",
+      "Tiềm lực chính trị, tinh thần",
+      "Tiềm lực kinh tế",
+      "Tiềm lực chính trị, quân sự"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Thế trận quốc phòng, an ninh là:",
+    "options": [
+      "Sự sắp xếp, bố trí lực lượng, phương tiện, cơ sở vật chất, tài chính trên phạm vi cả nước theo yêu cầu của chiến tranh nhân dân bảo vệ Tổ quốc Việt Nam xã hội chủ nghĩa.",
+      "Sự tổ chức, bố trí lực lương, tiềm lực mọi mặt của đất nước và của toàn dân trên toàn bộ lãnh thổ theo yêu cầu của quốc phòng, an ninh, bảo vệ Tổ quốc Việt Nam xã hội chủ nghĩa",
+      "Sự chuẩn bị toàn diện mọi mặt của đất nước từ trung ương đến các địa phương trên phạm vi cả nước đáp ứng yêu cầu phòng thủ, bảo vệ Tổ quốc Việt Nam xã hội chủ nghĩa",
+      "Sự chuẩn bị đầy đủ nhân lực, vật lực, tài chính, triển khai bố trí lực lượng, tổ chức phòng thủ dân sự theo yêu cầu của nhiệm vụ bảo vệ Tổ quốc Việt Nam xã hội chủ nghĩa"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "“ Số lượng, chất lượng đội ngũ cán bộ khoa học kỹ thuật, cơ sở vật chất kỹ thuật có thể huy động phục vụ cho quốc phòng, an ninh và năng lực ứng dụng kết quả nghiên cứu khoa học có thể đáp ứng nhu cầu quốc phòng, an ninh là nội dung biểu hiện của:",
+    "options": [
+      "Tiềm lực kinh tế của nến quốc phòng toàn dân, an ninh nhân dân",
+      "Tiềm lực kỹ thuật quân sự của nền quốc phòng toàn dân, an ninh nhân dân",
+      "Tiềm lực khoa học, công nghệ của nền quốc phòng toàn dân, an ninh n hân dân",
+      "Tiềm lực khoa học quân sự của nền quốc phòng toàn dân, an ninh nhân dân"
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "“Thường xuyên thực hiện giáo dục quốc phòng, an ninh là một biện pháp nhằm:",
+    "options": [
+      "Tác động tích cực và trực tiếp đến nhận thức về nhiệm vụ quốc phòng, an ninh của nhân dân",
+      "Tác động tích cực và trực tiếp đến trình độ dân trí về bảo vệ độc lập, chủ quyền, thống nhất toàn vẹn lãnh thổ",
+      "Tác động mạnh mẽ đến ý chí tinh thần của cả hệ thống chính trị trong sự nghiệp xây dựng và bảo vệ Tổ quốc",
+      "Tác động trực tiếp đến nhận thức, tinh thần và ý chí quyết tâm của lực lượng vũ trang trong khu vực phòng thủ"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Một trong những nội dung về tăng cường giáo dục quốc phòng, an ninh cho toàn dân là:",
+    "options": [
+      "Giáo dục về bản chất hiếu chiến, xâm lược của chủ nghĩa đế quốc",
+      "Giáo dục tình yêu quê hương, đất nước, chế độ xã hội chủ nghĩa",
+      "Giáo dục lòng căm thù giặc, sẵn sàng chiến đấu hy sinh vì Tổ quốc",
+      "Giáo dục lòng trung thành, ý chí quyết tâm chiến đấu"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Tiến hành chiến tranh xâm lược nước ta, khó khăn cơ bản của địch là:",
+    "options": [
+      "Phải đương đầu với một dân tộc có truyền thống kiên cường bất khuất chống giặc ngoại xâm.",
+      "Tiến hành một cuộc chiến tranh phi nghĩa sẽ bị thế giới lên án",
+      "Phải tác chiến trong điều kiện địa hình, thời tiết phức tạp.",
+      "Tất cả đều đúng."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Điểm mạnh cơ bản của địch khi tiến hành chiến tranh xâm lược nước ta là:",
+    "options": [
+      "Vũ khí trang bị hiện đại.",
+      "Tiềm lực kinh tế, quân sự, khoa học công nghệ rất lớn.",
+      "Quân số đông.",
+      "Có sự cấu kết với bọn phản động trong nước."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Một trong những tính chất của chiến tranh nhân dân bảo vệ tổ quốc:",
+    "options": [
+      "Là cuộc chiến tranh toàn dân, lấy lực lượng vũ trang làm nòng cốt.",
+      "Là cuộc chiến tranh toàn dân, toàn diện, lấy lực lượng vũ trang làm nòng cốt.",
+      "Là cuộc chiến tranh toàn diện lấy quân sự là quyết định.",
+      "Là cuộc chiến tranh cách mạng chống các thế lực phản cách mạng."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Một trong những tính chất của chiến tranh nhân dân bảo vệ tổ quốc:",
+    "options": [
+      "Là cuộc chiến tranh tự vệ, chính nghĩa.",
+      "Là cuộc chiến tranh cách mạng, bảo vệ độc lập dân tộc.",
+      "Là cuộc chiến tranh tự vệ, chính nghĩa, cách mạng.",
+      "Là cuộc chiến tranh chính nghĩa, bảo vệ chế độ chủ nghĩa xã hội."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Tính hiện đại trong chiến tranh nhân dân bảo vệ tổ quốc ở Việt Nam được thể hiện ở chỗ:",
+    "options": [
+      "Sử dụng vũ khí trang bị hiện đại để tiến hành chiến tranh.",
+      "Sử dụng vũ khí trang bị hiện đại để đánh bại kẻ thù có vũ khí hiện đại hơn.",
+      "Hiện đại về vũ khí, trang bị, tri thức và nghệ thuật quân sự.",
+      "Kết hợp sử dụng vũ khí tương đối hiện đại với hiện đại để tiến hành chiến tranh."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Quan điểm thực hiện toàn dân đánh giặc trong chiến tranh nhân dân bảo vệ tổ quốc có ý nghĩa:",
+    "options": [
+      "Là điều kiện để mỗi người dân được tham gia đánh giặc, giữ nước.",
+      "Là điều kiện để phát huy cao nhất yếu tố con người trong chiến tranh.",
+      "Là điều kiện để phát huy cao nhất sức mạnh tổng hợp trong cuộc chiến tranh.",
+      "Là điều kiện để thực hiện đánh giặc rộng khắp."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Trong 4 mặt trận sau, mặt trận nào có ý nghĩa quyết định trong chiến tranh:",
+    "options": [
+      "Mặt trận kinh tế.",
+      "Mặt trận quân sự.",
+      "Mặt trận ngoại giao.",
+      "Mặt trận chính trị."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Theo quan điểm của Đảng ta, yếu tố quyết định thắng lợi trên chiến trường là:",
+    "options": [
+      "Vũ khí trang bị kỹ thuật hiện đại.",
+      "Vũ khí hiện đại, nghệ thuật tác chiến cao.",
+      "Con người và vũ khí, con người là quyết định.",
+      "Vũ khí hiện đại và người chỉ huy giỏi."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Một trong những quan điểm của Đảng ta về chuẩn bị cho chiến tranh nhân dân bảo vệ Tổ quốc:",
+    "options": [
+      "Chuẩn bị mọi mặt trên cả nước để đánh lâu dài.",
+      "Chuẩn bị đầy đủ tiềm lực kinh tế, quân sự để đánh lâu dài.",
+      "Chuẩn bị mọi mặt trên cả nước, cũng như từng khu vực để đủ sức đánh lâu dài.",
+      "Chuẩn bị trên tất cả khu vực phòng thủ để đủ sức đánh lâu dài."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Phải kết hợp kháng chiến với xây dựng, vừa chiến đấu vừa sản xuất vì một trong những lý do sau:",
+    "options": [
+      "Cuộc chiến tranh rất ác liệt, kẻ thù sử dụng vũ khí công nghệ cao.",
+      "Cuộc chiến tranh rất ác liệt, tổn thất về người và vật chất rất lớn.",
+      "Cuộc chiến tranh sẽ mở rộng, không phân biệt tiền tuyến, hậu phương.",
+      "Cuộc chiến tranh kẻ thù sử dụng một lượng bom đạn rất lớn để tàn phá."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Trong chiến tranh nhân dân bảo vệ tổ quốc phải kết hợp chặt chẽ giữa:",
+    "options": [
+      "Chống quân xâm lược với chống bọn khủng bố.",
+      "Chống địch tấn công từ bên ngoài với bạo loạn lật đổ từ bên trong.",
+      "Chống bạo loạn lật đổ với các hoạt động phá hoại khác.",
+      "Chống bạo loạn với trấn áp bọn phản động."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Phải kết hợp đấu tranh quân sự với bảo đảm an ninh chính trị, trật tự an toàn xã hội vì:",
+    "options": [
+      "Lực lượng phản động tiến hành phá hoại, lật đổ chính quyền.",
+      "Lực lượng phản động lợi dụng chiến tranh kết hợp với phản động nước ngoài chống phá.",
+      "Lực lượng phản động trong nước cấu kết với quân xâm lược để chống phá.",
+      "Lực lượng phản động trong nước lợi dụng cơ hội chiến tranh để làm rối loan trật tự trị an."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Kết hợp sức mạnh dân tộc với sức mạnh thời đại nhằm:",
+    "options": [
+      "Tranh thủ sự giúp đỡ của nhân dân thế giới.",
+      "Tạo nên sức mạnh tổng hợp bao gồm cả nội lực và ngoại lực.",
+      "Nêu cao tinh thần đoàn kết quốc tế.",
+      "Tranh thủ sự ủng hộ mọi mặt của các nước XHCN."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Một trong những nội dung chủ yếu của chiến tranh nhân dân là:",
+    "options": [
+      "Tổ chức thế trận toàn dân đánh giặc.",
+      "Tổ chức thế trận đánh giặc của các lực lượng vũ trang nhân dân.",
+      "Tổ chức thế trận chiến tranh nhân dân.",
+      "Tổ chức thế trận phòng thủ của chiến tranh nhân dân."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Thế trận chiến tranh nhân dân là:",
+    "options": [
+      "Sự tổ chức, bố trí lực lượng để tiến hành chiến tranh và hoạt động tác chiến.",
+      "Sự tổ chức, bố trí, các lực lượng vũ trang nhân dân đánh giặc.",
+      "Sự tổ chức, bố trí lực lượng phòng thủ đất nước.",
+      "Sự tổ chức, bố trí các lực lượng chiến đấu trên chiến trường."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Trong chiến tranh nhân dân bảo vệ tổ quốc, thế trận của chiến tranh được:",
+    "options": [
+      "Bố trí rộng trên cả nước, tập trung ở khu vực chủ yếu.",
+      "Bố trí rộng trên cả nước, nhưng phải có trọng tâm trọng điểm.",
+      "Bố trí rộng trên cả nước, tập trung ở các vùng kinh tế trọng điểm.",
+      "Bố trí rộng trên cả nước, tập trung ở các địa bàn trọng điểm."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Lực lượng trong chiến tranh nhân dân bảo vệ tổ quốc gồm:",
+    "options": [
+      "Lực lượng vũ trang ba thứ quân.",
+      "Lực lượng toàn dân lấy lực lượng vũ trang ba thứ quân làm nòng cốt.",
+      "Lực lượng vũ trang ba thứ quân kết hợp các lực lượng vũ trang khác",
+      "Là sự phối hợp giữa các lực lượng."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Mục đính của chiến tranh nhân dân là để:",
+    "options": [
+      "Tiêu hao, tiêu diệt kẻ thù.",
+      "Đánh bại kẻ thù xâm lược.",
+      "Bảo vệ vững chắc tổ quốc Việt Nam xã hội chủ nghĩa.",
+      "Bảo vệ độc lập chủ quyền lãnh thổ."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Trường hợp nào sau đây chỉ lực lượng vũ trang ba thứ quân ?",
+    "options": [
+      "Bộ đội chủ lực, bộ đội địa phương, dân quân tự vệ.",
+      "Quân đội, công an, dân quân tự vệ.",
+      "Quân thường trực, quân dự bị, lực lượng dân phòng.",
+      "Bộ đội địa phương, dân quân tự vệ, thanh niên xung phong."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Tiến hành chiến tranh nhân dân phải lấy lực lượng nào làm nòng cốt?",
+    "options": [
+      "Lực lượng quân đội.",
+      "Lực lượng chủ lực.",
+      "Lấy lực lượng vũ trang nhân dân.",
+      "Dân quân tự vệ và bộ đội địa phương."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Tiến hành chiến tranh toàn diện nhưng phải lấy mặt trận nào là chủ yếu, quyết định.",
+    "options": [
+      "Mặt trận kinh tế.",
+      "Mặt trận chính trị.",
+      "Mặt trận ngoại giao.",
+      "Mặt trận quân sự."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Trong chiến tranh nhân dân phải ra sức thu hẹp không gian, rút ngắn thời gian nhằm mục đích gì?",
+    "options": [
+      "Để địch co cụm và tiêu diệt được nhanh chóng.",
+      "Để giảm bớt thiệt hại và có được hậu phương ổn định cung cấp cho chiến trường.",
+      "Để bảo đảm cho nền kinh tế hoạt động.",
+      "Để nhân dân không hoảng loạn."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Trong chiến tranh ta càng đánh càng mạnh vì sao?",
+    "options": [
+      "Vì ta vừa kháng chiến vừa xây dựng.",
+      "Vì ta vừa đánh giặc vừa lao động sản xuất.",
+      "Vì ta biết tiết kiệm và bồi dưỡng lực lượng.",
+      "Vì cả 3 lý do trên."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Quan điểm kết hợp đấu tranh quân sự với bảo đảm an ninh chính trị, giữ gìn trật tự an toàn xã hội...có nghĩa là :",
+    "options": [
+      "Vừa đánh giặc ngoài vừa dẹp thù trong.",
+      "Vừa đánh giặc vừa trấn áp tội phạm.",
+      "Vừa đánh giặc vừa giữ gìn hòa bình, ổn định cho đất nước.",
+      "Vừa bảo đảm an ninh vừa giữ gìn trật tự an toàn xã hội."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "\"...Tranh thủ sự giúp đỡ quốc tế, sự đồng tình ủng hộ của nhân dân tiến bộ trên thế giới thể hiện tinh thần quan điểm nào của Đảng trong chiến tranh nhân dân?",
+    "options": [
+      "Quan điểm phát huy sức mạnh thời đại.",
+      "Quan điểm tự lực tự cường.",
+      "Quan điểm ngoại giao của Đảng.",
+      "Quan điểm đoàn kết Quốc tế."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Chiến tranh nhân dân được thể hiện ở nước ta từ khi nào?",
+    "options": [
+      "Từ kháng chiến chống Pháp.",
+      "Từ kháng chiến chống Mỹ.",
+      "Từ thời phong kiến.",
+      "Từ thời nguyên thủy."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Những câu trích dưới đây, câu nào không thể hiện tinh thần chiến tranh nhân dân?",
+    "options": [
+      "“Hễ là người Việt Nam thì phải cầm vũ khí đứng lên chống thực dân Pháp cứu tổ quốc”.",
+      "“31 triệu dân tất cả hành quân, tất cả thành chiến sỹ...\"",
+      "“Nhằm thẳng quân thù mà bắn, máy bay mỹ không có gì đáng sợ\".",
+      "“Giặc đến nhà đàn bà cũng đánh\"."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Nhận định nào sau đây đúng?",
+    "options": [
+      "Chiến tranh hiện đại, sử dụng vũ khí công nghệ cao không thể tiến hành chiến tranh nhân dân.",
+      "Chiến tranh hiện đại, sử dụng vũ khí công nghệ cao chiến tranh nhân dân vẫn được tiến hành và phát huy hiệu quả.",
+      "Chiến tranh nhân dân chỉ phù hợp với vũ khí thông thường.",
+      "Tương lai chiến tranh nhân dân không còn tác dụng nữa."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Thế trận chiến tranh nhân dân là :",
+    "options": [
+      "Xây dựng các công trình phòng thủ trong nhân dân.",
+      "Thế bố trí dân cư trong cả nước.",
+      "Là sự tổ chức bố trí lực lượng, phương tiện để tiến hành chiến tranh.",
+      "Là việc sắp xếp phân chia, bố trí vũ khí thiết bị."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Nhận định nào sau đây đúng?",
+    "options": [
+      "Chiến tranh nhân dân mâu thuẫn với lấy nhỏ đánh lớn, lấy ít đánh nhiều.",
+      "Chiến tranh nhân dân chính là tạo cơ sở cho lấy nhỏ đánh lớn, lấy ít đánh nhiều.",
+      "Chiến tranh nhân dân là nghệ thuật hao tổn lực lượng.",
+      "Lực lượng vũ trang tỉnh nhuệ không cần phải chiến tranh nhân dân."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Một trong những mục đích của chiến tranh nhân dân bảo hà vệ tổ quốc Việt Nam XHCN là:",
+    "options": [
+      "Bảo vệ lợi ích quốc gia, dân tộc.",
+      "Bảo vệ hậu phương vững chắc.",
+      "Bảo đảm “thế trận lòng dân”.",
+      "Bảo đảm cho tiền tuyến càng đánh, càng mạnh."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Điểm mạnh cơ bản của địch khi tiến hành chiến tranh xâm lược Việt Nam là:",
+    "options": [
+      "Sử dụng biện pháp phi vũ trang để lừa bịp đư luận.",
+      "Tiến công VN theo học thuyết tác chiến “Không - Bộ - Biển\".",
+      "Thực hiện “đánh nhanh, giải quyết nhanh\".",
+      "Có thể cấu kết được với lực lượng phản động nội địa."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Một trong những tính chất của chiến tranh nhân dân bảo vệ Tổ quốc là:",
+    "options": [
+      "Là cuộc chiến tranh toàn dân, lấy lực lượng vũ trang làm nòng cốt.",
+      "Là cuộc chiến tranh toàn dân, toàn diện, lấy lực lượng vũ trang ba thứ quân làm nòng cốt.",
+      "Là cuộc chiến tranh toàn diện lấy quân sự là quyết định.",
+      "Là cuộc chiến tranh cách mạng chống các thế lực phản cách mạng."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Mặt trận nào có ý nghĩa quyết định giành thắng lợi trong chiến tranh nhân dân Việt Nam?",
+    "options": [
+      "Mặt trận kinh tế.",
+      "Mặt trận ngoại giao.",
+      "Mặt trận quân sự.",
+      "Mặt trận chính trị."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Theo quan điểm của Đảng, yếu tố quyết định thắng lợi trên chiến trường là:",
+    "options": [
+      "Vũ khí trang bị kỹ thuật hiện đại.",
+      "Vũ khí hiện đại, nghệ thuật tác chiến cao.",
+      "Con người và vũ khí, con người là quyết định.",
+      "Vũ khí hiện đại và người chỉ huy giỏi."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Trong chiến tranh nhân dân bảo vệ Tổ quốc phải kết hợp chặt chẽ giữa:",
+    "options": [
+      "Chống quân xâm lược với chống bọn khủng bố.",
+      "Chống quân địch tấn công từ bên ngoài và bạo loạn lật đổ từ bên trong.",
+      "Chống bạo loạn và trấn áp bọn phản động.",
+      "Chống bạo loạn lật đổ và các hoạt động phá hoại khác."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Trong chiến tranh nhân dân kết hợp sức mạnh dân tộc với sức mạnh thời đại nhằm:",
+    "options": [
+      "Đoàn kết mở rộng quan hệ, tranh thủ sự ủng hộ của thế giới.",
+      "Tăng cường đấu tranh với các lực lượng phản động.",
+      "Nhận thức kịp thời về tình hình thế giới.",
+      "Tranh thủ sự ủng hộ mọi mặt của các nước xã hội chủ nghĩa."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Lực lượng trong chiến tranh nhân dân bảo vệ Tổ quốc gồm:",
+    "options": [
+      "Lực lượng vũ trang ba thứ quân.",
+      "Lực lượng toàn dân lấy lực lượng vũ trang ba thứ quân làm nòng cốt.",
+      "Lực lượng vũ trang ba thứ quân kết hợp các lực lượng vũ trang khác.",
+      "Là sự phối hợp giữa các lực lượng."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Lực lượng vũ trang ba thứ quân gồm:",
+    "options": [
+      "Bộ đội chủ lực, bộ đội địa phương, dân quân tự vệ.",
+      "Quân đội, công an, dân quân tự vệ.",
+      "Quân thường trực, quân dự bị, lực lượng dân phòng.",
+      "Bộ đội địa phương, dân quân tự vệ, thanh niên xung phong."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Tiến hành chiến tranh nhân dân, toàn dân đánh giặc phải lấy lực lượng nào làm nòng cốt?",
+    "options": [
+      "Lực lượng quân đội.",
+      "Lực lượng bộ đội chủ lực.",
+      "Lực lượng vũ trang nhân dân.",
+      "Dân quân tự vệ và bộ đội địa phương."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Tiến hành chiến tranh toàn diện phải kết hợp chặt chẽ giữa:",
+    "options": [
+      "Thế trận chiến tranh với lực lượng chiến tranh.",
+      "Chống địch tấn công bằng biện pháp phi vũ trang với bạo loạn lật đổ từ bên trong.",
+      "Đấu tranh quân sự, chính trị, ngoại giao, kinh tế, văn hóa và tư tưởng.",
+      "Chống bạo loạn lật đổ với các hoạt động phá hoại khác."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Trong chiến tranh nhân dân tại sao phải kết hợp kháng chiến với xây dựng, vừa kháng chiến vừa xây dựng?",
+    "options": [
+      "Kẻ địch đẩy mạnh thủ đoạn kết hợp với lực lượng phản động nội địa.",
+      "Kẻ địch sử dụng chiến tranh tâm lý.",
+      "Nhằm xây dựng tốt nòng cốt của chiến tranh nhân dân Việt Nam.",
+      "Do nhu cầu bảo đảm chiến tranh và ổn định đời sống nhân dân đòi hỏi cao và khẩn trương."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Điền vào chỗ trống cụm từ còn thiếu trong đoạn văn sau: “Kết hợp sức mạnh dân tộc với ... phát huy tinh thần tự lực tự cường, tranh thủ sự giúp đỡ quốc tế, sự đồng tình, ủng hộ của nhân dân tiến bộ trên thế giới\".",
+    "options": [
+      "xu thế toàn cầu hóa",
+      "sức mạnh thời đại",
+      "sức mạnh của dư luận quốc tế",
+      "sức mạnh quốc tế"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Tổ chức thế trận chiến tranh nhân dân là:",
+    "options": [
+      "Sự tổ chức lực lượng để tiến hành chiến tranh và hoạt động tác chiến.",
+      "Sự tổ chức lực lượng trong quá trình chuẩn bị chiến tranh.",
+      "Sự bố trí lực lượng nòng cốt khi có chiến tranh xảy ra.",
+      "Sự sắp xếp lực lượng ngay từ thời bình ở các khu vực có nguy cơ xảy ra chiến tranh."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Một trong những biện pháp để tiến hành chiến tranh toàn diện, kết hợp chặt chẽ giữa các mặt trận là:",
+    "options": [
+      "Đảng phải có đường lối chiến lược đúng đến cho từng mặt trận đấu tranh.",
+      "Tăng cường giáo dục quốc phòng và an ninh cho toàn dân.",
+      "Xác định dùng đối tượng tác chiến của chiến tranh nhân dân Việt Nam.",
+      "xác định đây là cuộc chiến tranh chính nghĩa, tự vệ cách mạng của Việt Nam."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Nhận định nào sau đây đúng:",
+    "options": [
+      "Chiến tranh nhân dân đòi hỏi sự nghiên cứu để phát triển vũ khí mới.",
+      "Chiến tranh nhân dân bảo vệ tổ quốc Việt Nam XHCN áp dụng chiến thuật “lấy ít đánh nhiều”, “lấy nhỏ đánh lớn\".",
+      "Chiến tranh nhân dân Việt Nam chỉ phù hợp với vũ khí thông thường.",
+      "Trong tương lai, chiến tranh bằng vũ khí công nghệ cao sẽ thay thể chiến tranh nhân dân."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Nhận định nào sau đây KHÔNG đúng:",
+    "options": [
+      "Để đi đến thắng lợi, nhân dân ta vẫn phải tiến hành chiến tranh nhân dân, toàn dân, toàn diện.",
+      "Trong chiến tranh nhân dân, Việt Nam phải vừa kháng chiến, vừa duy trì và đẩy mạnh sản xuất.",
+      "Đi đôi với đấu tranh quân sự trên chiến trường, Việt Nam phải kịp thời trấn áp mọi âm mưu và hành động phá hoại của địch ở hậu phương.",
+      "Chiến tranh nhân dân Việt Nam có đặc điểm là hiện đại về vũ khí, trang thiết bị, tri thức và nghệ thuật quân sự."
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Trong chiến tranh nhân dân tại sao Việt Nam phải chuẩn bị mọi mặt trên cả nước và từng khu vực để đủ sức đánh lâu dài?",
+    "options": [
+      "Kẻ thù xâm lược Việt Nam có tiềm lực quân sự, kinh tế mạnh hơn rất nhiều lần.",
+      "Kẻ thù tiến công bất ngờ bằng các “đòn phủ đầu”.",
+      "Kẻ thù sử dụng thủ đoạn kết hợp với các lực lượng phản động nội địa.",
+      "Kẻ thù không đủ kỹ năng để đánh dài ngày do chi phí tốn kém."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Một trong những quan điểm của Đảng Cộng sản Việt Nam về chuẩn bị cho chiến tranh nhân dân bảo vệ Tổ quốc là:",
+    "options": [
+      "Chuẩn bị mọi mặt trên cả nước để đánh lâu dài.",
+      "Chuẩn bị đầy đủ tiềm lực kinh tế, quân sự để đánh lâu dài.",
+      "Chuẩn bị mọi mặt trên cả nước cũng như từng khu vực để đủ sức đánh lâu dài.",
+      "Chuẩn bị trên tất cả khu vực phòng thủ để đủ sức đánh lâu dài."
+    ],
+    "correctAnswerLetter": "C"
+  },
+  {
+    "question": "Lực lượng toàn dân trong chiến tranh nhân dân được tổ chức chặt chẽ thành các lực lượng nào?",
+    "options": [
+      "Lực lượng vũ trang ba thứ quân.",
+      "Lực lượng quần chúng rộng rãi và lực lượng quân sự.",
+      "Lực lượng quần chúng rộng rãi và bộ đội địa phương.",
+      "Lực lượng vũ trang nhân dân."
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Đối tượng của chiến tranh nhân dân bảo vệ Tổ quốc ở Việt Nam là:",
+    "options": [
+      "Chủ nghĩa đế quốc và phản động lưu vong",
+      "Chủ nghĩa khủng bố quốc tế",
+      "Các thế lực phản cách mạng",
+      "Chủ nghĩa đế quốc và các thế lực phản động"
+    ],
+    "correctAnswerLetter": "D"
+  },
+  {
+    "question": "Một trong những âm mưu, thủ đoạn của kẻ thù khi xâm lược nước ta là:",
+    "options": [
+      "Thực hiện đánh nhanh, thắng nhanh, kết hợp tiến công quân sự từ bên ngoài với bạo loạn lật đổ từ bên trong",
+      "Đánh đồng loạt các mục tiêu, trên từng khu vực và kết hợp với các biện pháp phi vũ trang để tuyên truyền, lừa bịp dư luận",
+      "Thực hiện bao vây phong tỏa kinh tế, quân sự, vừa đánh vừa thăm dò phản ứng của ta, kết hợp với lôi kéo đồng minh",
+      "Đánh hủy diệt ngay từ đầu, đưa lực lượng đối lập lên nắm quyền, kết hợp với đưa lực lượng quân sự vào chiếm đóng hỗ trợ chính phủ mới"
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Tiến hành chiến tranh xâm lược nước ta, khó khăn cơ bản nhất của địch là:",
+    "options": [
+      "Tiến hành một cuộc chiến tranh xâm lược, chiến tranh phi nghĩa sẽ bị thế giới lên án",
+      "Phải đương đầu với một dân tộc có truyền thống kiên cường bất khuất chống giặc ngoại xâm",
+      "Phải tác chiến trong điều kiện địa hình thời tiết phức tạp",
+      "Có nhiều khó khăn trong công tác đảm bảo hậu cần kỹ thuật"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Một trong những đặc điểm của chiến tranh nhân dân bảo vệ Tổ quốc là:",
+    "options": [
+      "Khu vực phòng thủ tỉnh, thành phố ngày càng được củng cố và phát triển vững chắc",
+      "Nền quốc phòng toàn dân, an ninh nhân dân đã được chuẩn bị từ thời bình và thường xuyên được củng cố, phát triển",
+      "Hình thái đất nước được chuẩn bị sẵn sàng, thế trận quốc phòng, an ninh ngày càng được củng cố vững chắc",
+      "Thế trận quốc phòng, an ninh được xây dựng rộng khắp trên cả nước, từng địa phương, có trọng tâm, trọng điểm"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Điểm mạnh cơ bản của địch khi tiến hành chiến tranh xâm lược nước ta là:",
+    "options": [
+      "Có vũ khí trang bị hiện đại, khoa học - công nghệ tiên tiến, kỹ thuật quân sự hiện đại",
+      "Có ưu thế tuyệt đối về sức mạnh quân sự, kinh tế và khoa học, công nghệ",
+      "Quân số đông, vũ khí, trang bị kỹ thuật hiện đại",
+      "Khi tiến công, có sự cấu kết với bọn phản động trong nước gây bạo loạn"
+    ],
+    "correctAnswerLetter": "B"
+  },
+  {
+    "question": "Một trong những tính chất của chiến tranh nhân dân bảo vệ tổ quốc là:",
+    "options": [
+      "Là cuộc chiến tranh tự vệ, chính nghĩa",
+      "Là cuộc chiến tranh cách mạng, bảo vệ độc lập dân tộc",
+      "Là cuộc chiến tranh mang tính hiện đại",
+      "Là cuộc chiến tranh cách mạng, bảo vệ chế độ chủ nghĩa xã hội."
+    ],
+    "correctAnswerLetter": "A"
+  },
+  {
+    "question": "Chiến tranh nhân dân bảo vệ Tổ quốc “là cuộc chiến tranh chính nghĩa, tự vệ cách mạng, nhằm bảo vệ độc lập tự do của dân tộc, bảo vệ độc lập chủ quyền, thống nhất toàn vẹn lãnh thổ của đất nước, bảo vệ Đảng, bảo vệ chế độ, bảo vệ nhân dân là một nội dung của:",
+    "options": [
+      "Đặc trưng nền quốc phòng toàn dân, an ninh nhân dân",
+      "Đặc điểm của chiến tranh nhân dân bảo vệ Tổ quốc",
+      "Quan điểm của Đảng về chiến tranh nhân dân bảo vệ Tổ quốc",
+      "Tính chất của chiến tranh nhân dân bảo vệ Tổ quốc"
+    ],
+    "correctAnswerLetter": "D"
+  }
+]

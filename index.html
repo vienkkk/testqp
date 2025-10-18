@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trắc nghiệm GDQP HP1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>Trắc nghiệm GDQP HP1</h1>
+        <div id="quiz-header">
+            <p>Số câu hỏi: <span id="question-count">0</span>/20</p>
+            <p>Thời gian còn lại: <span id="timer">15:00</span></p>
+        </div>
+        <hr>
+        <div id="question-area">
+            <h2 id="question-text"></h2>
+            <div id="options-container">
+                </div>
+        </div>
+        <div id="navigation-buttons">
+             <button id="next-button">Câu tiếp theo</button>
+        </div>
+         <div id="result-area" style="display: none;">
+            <h2>Kết quả</h2>
+            <p>Số câu đúng: <span id="correct-count">0</span>/20</p>
+            <p>Điểm: <span id="score">0</span>/10</p>
+            <button id="restart-button">Làm lại bài</button>
+        </div>
+        <button id="start-button">Bắt đầu làm bài</button>
+    </div>
+
+    <script src="/main.js"></script>
+</body>
+</html>
